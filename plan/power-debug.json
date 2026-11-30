@@ -4,7 +4,7 @@
   "parsed": [
    [
     "PS",
-    82,
+    81,
     null
    ],
    [
@@ -53,17 +53,17 @@
     "#F4A306"
    ],
    [
-    "SHB",
-    1,
+    "Independent",
+    2,
     null
    ],
    [
-    "BASHKË",
+    "SHB",
     1,
     null
    ]
   ],
-  "raw": "'''Government ([[Rama IV Government]]) (82)'''<br />\n*{{Color box|{{party color|Socialist Party of Albania}}|border=silver}} [[Socialist Party of Albania|PS]] (82)\n'''[[Confidence and supply|Supported by]] (3)'''<br />\n*{{Color box|{{party color|Social Democratic Party of Albania (2021)}}|border=silver}} [[Social Democratic Party of Albania|PSD]] (3)\n'''Opposition (55)'''\n*{{Color box|{{party color|Democratic Party of Albania}}|border=silver}} [[Democratic Party of Albania|PD]] –  [[Alliance for a Magnificent Albania|ASHM]] (49){{efn|\n*{{Color box|{{party color|Democratic Party of Albania}}|border=silver}} [[Democratic Party of Albania|PD]] (41)\n*{{Color box|{{party color|Freedom Party of Albania}}|border=silver}} [[Freedom Party of Albania|PL]] (4)\n*{{Color box|{{party color|Legality Movement Party}}|border=silver}} [[Legality Movement Party|PLL]] (1)\n*{{Color box|{{party color|Environmentalist Agrarian Party}}|border=silver}} [[Environmentalist Agrarian Party|PAA]] (1)\n*{{Color box|{{party color|Unity for Human Rights Party}}|border=silver}} [[Unity for Human Rights Party|PBDNJ]] (1)\n*{{Color box|{{party color|Republican Party of Albania}}|border=silver}} [[Republican Party of Albania|PR]] (1)\n}}\n*{{Color box|#F4A306|border=silver}} [[Opportunity Party (Albania)|MUNDËSIA]] (2)\n*{{Color box|{{party color|Lëvizja Shqipëria Bëhet}}|border=silver}} [[Lëvizja Shqipëria Bëhet|SHB]] ([[Ana Dajko|1]])\n*{{Color box|{{party color|Lëvizja Bashkë}}|border=silver}} [[Lëvizja_Bashkë|BASH"
+  "raw": "'''Government ([[Rama IV Government]]) (81)'''<br />\n*{{Color box|{{party color|Socialist Party of Albania}}|border=silver}} [[Socialist Party of Albania|PS]] (81)\n'''[[Confidence and supply|Supported by]] (3)'''<br />\n*{{Color box|{{party color|Social Democratic Party of Albania (2021)}}|border=silver}} [[Social Democratic Party of Albania|PSD]] (3)\n'''Opposition (56)'''\n*{{Color box|{{party color|Democratic Party of Albania}}|border=silver}} [[Democratic Party of Albania|PD]] –  [[Alliance for a Magnificent Albania|ASHM]] (49){{efn|\n*{{Color box|{{party color|Democratic Party of Albania}}|border=silver}} [[Democratic Party of Albania|PD]] (41)\n*{{Color box|{{party color|Freedom Party of Albania}}|border=silver}} [[Freedom Party of Albania|PL]] (4)\n*{{Color box|{{party color|Legality Movement Party}}|border=silver}} [[Legality Movement Party|PLL]] (1)\n*{{Color box|{{party color|Environmentalist Agrarian Party}}|border=silver}} [[Environmentalist Agrarian Party|PAA]] (1)\n*{{Color box|{{party color|Unity for Human Rights Party}}|border=silver}} [[Unity for Human Rights Party|PBDNJ]] (1)\n*{{Color box|{{party color|Republican Party of Albania}}|border=silver}} [[Republican Party of Albania|PR]] (1)\n}}\n*{{Color box|#F4A306|border=silver}} [[Opportunity Party (Albania)|MUNDËSIA]] (2)\n*{{Color box|{{party color|Independent}}|border=silver}} [[Independent politician|Independent]] (2){{efn|[[Marjana Koçeku]] left [[Socialist Party of Albania|PS]] during the [[Flamingo Revolution]] an"
  },
  "asm American Samoa House of Representatives": {
   "seats": 21,
@@ -229,7 +229,7 @@
     "#54E3D8"
    ]
   ],
-  "raw": "'''[[Tarique Rahman ministry|Government]] (249)'''\n* {{Party legend|Bangladesh Nationalist Party|246}}\n* {{Party legend|Bangladesh Jatiya Party|1}}\n* {{Party legend|Ganosanhati Andolan|1}} \n* {{Party legend|Gono Odhikar Parishad|1}}\n'''[[Confidence and supply|Supported by]] (7)'''\n* {{Party legend|Independent|7}}<ref>{{Cite news |date=1 April 2026 |title=জামায়াত-এনসিপি এক জোটে, স্বতন্ত্র এমপিরা বিএনপির সঙ্গে |trans-title=Jamaat-NCP in one alliance, independent MPs with the BNP |url=https://www.deshrupantor.com/676473/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%95-%E0%A6%9C%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0 |access-date=8 August 2026 |work=[[Desh Rupantor]] |language=bn}}</ref>\n'''[[Parliamentary opposition|Opposition]] (89)'''\n* {{party legend|11 Party Alliance|88}}\n** {{Party legend|Bangladesh Jamaat-e-Islami|76}}\n** {{Party legend|National Citizen Party|8}}\n** {{Party legend|Bangladesh Khelafat Majlis|3}}\n** {{colour box|000000}} [[Jatiya Ganotantrik Party|JGP]] (1)\n* {{colour box|54E3D8}} [[Khelafat Majlis|KM]] (1)<ref>{{Cite web |title=১১-দলীয় ঐক্যের কর্মসূচি থেকে সরে এল খেলাফত মজলিস |url=https://www.prothomalo.com/politics/h8ouv9tc8p |access-date=25 July 2026 |website=[[Prothom Alo]] |lang"
+  "raw": "'''[[Tarique Rahman ministry|Government]] (249)'''\n* {{Party legend|Bangladesh Nationalist Party|246}}\n* {{Party legend|Bangladesh Jatiya Party|1}}\n* {{Party legend|Ganosanhati Andolan|1}} \n* {{Party legend|Gono Odhikar Parishad|1}}\n'''[[Confidence and supply|Supported by]] (7)'''\n* {{Party legend|Independent|7}}<ref>{{Cite news |date=1 April 2026 |title=জামায়াত-এনসিপি এক জোটে, স্বতন্ত্র এমপিরা বিএনপির সঙ্গে |trans-title=Jamaat-NCP in one alliance, independent MPs with the BNP |url=https://www.deshrupantor.com/676473/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%95-%E0%A6%9C%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0 |access-date=8 August 2026 |work=[[Desh Rupantor]] |language=bn}}</ref>\n'''[[Parliamentary opposition|Opposition]] (88)'''\n* {{party legend|11 Party Alliance|88}}\n** {{Party legend|Bangladesh Jamaat-e-Islami|76}}\n** {{Party legend|National Citizen Party|8}}\n** {{Party legend|Bangladesh Khelafat Majlis|3}}\n** {{colour box|000000}} [[Jatiya Ganotantrik Party|JGP]] (1)\n'''[[Crossbench]] (4)'''\n* {{Party legend|Islami Andolan Bangladesh|1}}\n* {{colour box|54E3D8}} [[Khelafat Majlis|KM]] (1)<ref>{{Cite web |title=১১-দলীয় ঐক্যের কর্মসূচি থেকে সরে এল খেলাফত মজলিস |url=https://www.prothomalo.com/poli"
  },
  "bgr National Assembly (Bulgaria)": {
   "seats": null,
@@ -831,7 +831,7 @@
    ],
    [
     "Conservative Party",
-    247,
+    246,
     null
    ],
    [
@@ -866,7 +866,7 @@
    ],
    [
     "Non-affiliated",
-    44,
+    45,
     null
    ],
    [
@@ -1064,7 +1064,7 @@
     "#124E6B"
    ]
   ],
-  "raw": "'''Government ([[Cabinet of Andrej Plenković III]]) (66)'''\n*{{Color box|#295BA5|border=silver}} [[Croatian Democratic Union|HDZ]] (58){{efn|\n*{{Color box|#295BA5|border=silver}} [[Croatian Democratic Union|HDZ]] (56)\n*{{Color box|#0F75BC|border=silver}} [[Croatian Demochristian Party|HDS]] (1)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] [[Marijana Petir]] (1)}}\n*{{Color box|#7C767C|border=silver}} [[Homeland Movement (Croatia)|DP]] (8)\n'''[[Confidence and supply|Supported by]] (13)'''\n*{{Color box|#FFE01A|border=silver}} [[Croatian Social Liberal Party|HSLS]] & ind. (3){{efn|\n*{{Color box|#FFE01A|border=silver}} [[Croatian Social Liberal Party|HSLS]] (2)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] Vladimir Bilek (Czech and Slovak minority representative) (1)}}\n*{{Color box|{{party color|Croatian People's Party - Liberal Democrats}}|border=silver}} [[Croatian People's Party – Liberal Democrats|HNS]]–[[Croatian Peasant Party|HSS]] & ind. (3){{efn|\n*{{Color box|#FF9900|border=silver}} [[Croatian People's Party – Liberal Democrats|HNS]] (1)\n*{{Color box|#02B14B|border=silver}} [[Croatian Peasant Party|HSS]] (1)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] [[Armin Hodžić (politician)|Armin Hodžić]] (Albanian, Bosniak, Montenegrin, Macedonian and Slovenian minority representative)}}\n*{{Color box|#124E6B|border=silver}} Nezavisni–[[Croatian Party of Pensioners|HSU]] (3){{efn|\n*{{Color box"
+  "raw": "'''Government ([[Cabinet of Andrej Plenković III]]) (66)'''\n*{{Color box|#295BA5|border=silver}} [[Croatian Democratic Union|HDZ]] (58){{efn|\n*{{Color box|#295BA5|border=silver}} [[Croatian Democratic Union|HDZ]] (56)\n*{{Color box|#0F75BC|border=silver}} [[Croatian Demochristian Party|HDS]] (1)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] [[Marijana Petir]] (1)}}\n*{{Color box|#7C767C|border=silver}} [[Homeland Movement (Croatia)|DP]] (8)\n'''[[Confidence and supply|Supported by]] (13)'''\n*{{Color box|#FFE01A|border=silver}} [[Croatian Social Liberal Party|HSLS]] & ind. (3){{efn|\n*{{Color box|#FFE01A|border=silver}} [[Croatian Social Liberal Party|HSLS]] (2)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] Vladimir Bilek (Czech and Slovak minority representative) (1)}}\n*{{Color box|{{party color|Croatian People's Party - Liberal Democrats}}|border=silver}} [[Croatian People's Party – Liberal Democrats|HNS]]–[[Croatian Peasant Party|HSS]] & ind. (3){{efn|\n*{{Color box|#FF9900|border=silver}} [[Croatian People's Party – Liberal Democrats|HNS]] (1)\n*{{Color box|#02B14B|border=silver}} [[Croatian Peasant Party|HSS]] (1)\n*{{Color box|#DDDDDD|border=silver}} [[Independent politician|Independent]] [[Armin Hodžić (politician)|Armin Hodžić]] (Albanian, Bosniak, Montenegrin, Macedonian and Slovenian minority representative)}}\n*{{Color box|#124E6B|border=silver}} [[Nezavisni]]–[[Croatian Party of Pensioners|HSU]] (3){{efn|\n*{{Color"
  },
  "hun National Assembly (Hungary)": {
   "seats": 199,
@@ -1128,7 +1128,7 @@
     "#4AF336"
    ]
   ],
-  "raw": "'''[[Third Modi ministry|Government]] (319)'''\n'''{{Party legend|National Democratic Alliance|319}}'''\n* {{Party legend|Bharatiya Janata Party|241}}\n* {{Party legend|Nationalist Citizens Party of India|20}}<ref>{{cite web|url=https://www.indiatoday.in/india/story/tmc-rebels-seek-real-party-recognition-speaker-delhi-meet-2926495-2026-06-14?utm_campaign=promotion&utm_source=izooto&utm_medium=push_notifications|publisher=India Today|date=14 June 2026|title=Rebel TMC MPs to merge with Nationalist Citizens Party, to back NDA}}</ref>\n* {{Party legend|Telugu Desam Party|16}}\n* {{Party legend|Shiv Sena (2022–present)|13}}<ref name=\"SS(UBT) MPs join SHS\">{{cite web|url=https://www.livemint.com/politics/all-six-rebel-mps-uddhavs-shiv-sena-ubt-join-eknath-shindes-shiv-sena-11782129073559.html|title=Massive blow to Uddhav's Shiv Sena-UBT, all six rebel MPs join Eknath Shinde's Shiv Sena|work=Mint|accessdate=22 June 2026}}</ref>\n* {{Party legend|Janata Dal (United)|12}}\n* {{Party legend|Lok Janshakti Party (Ram Vilas)|5}} \n* {{Party legend|Janata Dal (Secular)|2}}\n* {{Party legend|Janasena Party|2}}\n* {{Party legend|Rashtriya Lok Dal|2}}\n* {{Party legend|Apna Dal (Sonelal)|1}}\n* {{Party legend|Asom Gana Parishad|1}}\n* {{Party legend|All Jharkhand Students Union|1}}\n* {{Party legend|Hindustani Awam Morcha|1}}\n* {{Party legend|Nationalist Congress Party|1}}\n* {{Party legend|Sikkim Krantikari Morcha|1}}\n'''[[Parliamentary opposition|Official Opposition]] (183)'''<br />\n'''{{Party legend|Indi"
+  "raw": "'''[[Third Modi ministry|Government]] (320)'''\n'''{{Party legend|National Democratic Alliance|320}}'''\n* {{Party legend|Bharatiya Janata Party|241}}\n* {{Party legend|Nationalist Citizens Party of India|20}}<ref>{{cite web|url=https://www.indiatoday.in/india/story/tmc-rebels-seek-real-party-recognition-speaker-delhi-meet-2926495-2026-06-14?utm_campaign=promotion&utm_source=izooto&utm_medium=push_notifications|publisher=India Today|date=14 June 2026|title=Rebel TMC MPs to merge with Nationalist Citizens Party, to back NDA}}</ref>\n* {{Party legend|Telugu Desam Party|16}}\n* {{Party legend|Shiv Sena (2022–present)|13}}<ref name=\"SS(UBT) MPs join SHS\">{{cite web|url=https://www.livemint.com/politics/all-six-rebel-mps-uddhavs-shiv-sena-ubt-join-eknath-shindes-shiv-sena-11782129073559.html|title=Massive blow to Uddhav's Shiv Sena-UBT, all six rebel MPs join Eknath Shinde's Shiv Sena|work=Mint|accessdate=22 June 2026}}</ref>\n* {{Party legend|Janata Dal (United)|12}}\n* {{Party legend|Lok Janshakti Party (Ram Vilas)|5}} \n* {{Party legend|Janata Dal (Secular)|2}}\n* {{Party legend|Janasena Party|2}}\n* {{Party legend|Rashtriya Lok Dal|2}}\n* {{Party legend|Apna Dal (Sonelal)|1}}\n* {{Party legend|Asom Gana Parishad|1}}\n* {{Party legend|All Jharkhand Students Union|1}}\n* {{Party legend|Hindustani Awam Morcha|1}}\n* {{Party legend|Nationalist Congress Party|1}}\n* {{Party legend|Shiromani Akali Dal|1}}\n* {{Party legend|Sikkim Krantikari Morcha|1}}\n'''[[Parliamentary opposition|Official Oppositio"
  },
  "irl Dáil Éireann": {
   "seats": 174,
@@ -1312,11 +1312,6 @@
     "#15793D"
    ],
    [
-    "United Torah Judaism",
-    7,
-    "#003366"
-   ],
-   [
     "Otzma Yehudit",
     7,
     "#F0491C"
@@ -1325,6 +1320,11 @@
     "Yisrael Beiteinu",
     7,
     "#23C2EB"
+   ],
+   [
+    "United Torah Judaism",
+    7,
+    "#003366"
    ],
    [
     "Shas",
@@ -1368,11 +1368,6 @@
     null
    ],
    [
-    "FI",
-    18,
-    null
-   ],
-   [
     "NM",
     3,
     null
@@ -1398,24 +1393,29 @@
     null
    ],
    [
+    "ScN",
+    1,
+    null
+   ],
+   [
     "Mixed",
-    2,
+    1,
     null
    ]
   ],
-  "raw": "'''[[Meloni government|Government]] (111)'''\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (63)\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|LSP]]–[[Sardinian Action Party|PSd'Az]] (30){{efn|\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (30){{efn|\n* {{Color box|#39B5BD|border=silver}} [[Fassa Association|AF]] ([[Elena Testor|1]])}}}}\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI–BP–PPE]] (18){{efn|\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI]] (18)\n}}\n<!--\n-->'''[[Confidence and supply|Supported by]] (9)'''\n* {{nowrap|{{Color box|{{party color|Us Moderates}}|border=silver}} [[Civics of Italy|CdI]] (7)}}{{efn|\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]] (3){{efn|\n* {{Color box|{{party color|Associative Movement Italians Abroad}}|border=silver}} [[Associative Movement of Italians Abroad|MAIE]] ([[Mario Borghese|1]])}}\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (2)\n* {{Color box|{{party color|Coraggio Italia}}|border=silver}} [[Coraggio Italia|CI]] ([[Michaela Biancofiore|1]])\n* {{Color box|{{party color|Union of the Centre (2002)}}|border=silver}} [[Union of the Centre (2002)|UdC]] ([[Antonio De Poli|1]])}}\n* {{Color box|{{party color|Independent}}|border=silve"
+  "raw": "'''[[Meloni government|Government]] (111)'''\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (63)\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|LSP]]–[[Sardinian Action Party|PSd'Az]] (30){{efn|\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (30){{efn|\n* {{Color box|#39B5BD|border=silver}} [[Fassa Association|AF]] ([[Elena Testor|1]])}}}}\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI–BP–PPE]] (18)\n<!--\n-->'''[[Confidence and supply|Supported by]] (9)'''\n* {{nowrap|{{Color box|{{party color|Us Moderates}}|border=silver}} [[Civics of Italy|CdI]] (8)}}{{efn|\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]] (3){{efn|\n* {{Color box|{{party color|Associative Movement Italians Abroad}}|border=silver}} [[Associative Movement of Italians Abroad|MAIE]] ([[Mario Borghese|1]])}}\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (2)\n* {{Color box|{{party color|Coraggio Italia}}|border=silver}} [[Coraggio Italia|CI]] ([[Michaela Biancofiore|1]])\n* {{Color box|{{party color|Union of the Centre (2002)}}|border=silver}} [[Union of the Centre (2002)|UdC]] ([[Antonio De Poli|1]])\n* {{Color box|{{party color|South calls North}}|border=silver}} [[South calls North|ScN]] ([[Raffaele De Rosa (politician)|1]])}}\n* {{Color box|{{party color|Indep"
  },
  "ita Chamber of Deputies (Italy)": {
   "seats": 400,
   "parsed": [
    [
     "FdI",
-    117,
+    116,
     null
    ],
    [
     "FdI",
-    116,
+    115,
     null
    ],
    [
@@ -1469,7 +1469,7 @@
     null
    ]
   ],
-  "raw": "'''[[Meloni Cabinet|Government]] (222)'''\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (117){{efn|\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (116)\n* {{Color box|#4889A3|border=silver}} [[Christian Democracy with Rotondi|DCR]] ([[Gianfranco Rotondi|1]])}}\n<!--\n-->\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (55){{efn|\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (55){{efn|\n* {{Color box|#A5C1D1|border=silver}} {{abbr|LCD|Christian Democratic Liberals}} ([[Andrea de Bertoldi|1]])}}}}\n<!--\n-->\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI–PPE]] (50){{efn|\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI]] (50){{efn|\n* {{Color box|{{party color|New Italian Socialist Party}}|border=silver}} [[New Italian Socialist Party|NPSI]] ([[Alessandro Battilocchio|1]])}}}}\n<!--\n-->'''[[Confidence and supply|Supported by]] (14)'''\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]]–[[Associative Movement of Italians Abroad|MAIE]]–[[Mara Carfagna|CP]] (8){{efn|\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]] (7){{efn|\n* {{Color box|#00519E|border=silver}} [[Cantiere Popolare|CP]] ([[Francesco Saverio Romano|1]])\n* {{Color box|{{party color|Associati"
+  "raw": "'''[[Meloni Cabinet|Government]] (221)'''\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (116){{efn|\n* {{Color box|{{party color|Brothers of Italy}}|border=silver}} [[Brothers of Italy|FdI]] (115)\n* {{Color box|#4889A3|border=silver}} [[Christian Democracy with Rotondi|DCR]] ([[Gianfranco Rotondi|1]])}}\n<!--\n-->\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (55){{efn|\n* {{Color box|{{party color|Lega (political party)}}|border=silver}} [[Lega (political party)|Lega]] (55){{efn|\n* {{Color box|#A5C1D1|border=silver}} {{abbr|LCD|Christian Democratic Liberals}} ([[Andrea de Bertoldi|1]])}}}}\n<!--\n-->\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI–PPE]] (50){{efn|\n* {{Color box|{{party color|Forza Italia (2013)}}|border=silver}} [[Forza Italia (2013)|FI]] (50){{efn|\n* {{Color box|{{party color|New Italian Socialist Party}}|border=silver}} [[New Italian Socialist Party|NPSI]] ([[Alessandro Battilocchio|1]])}}}}\n<!--\n-->'''[[Confidence and supply|Supported by]] (15)'''\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]]–[[Associative Movement of Italians Abroad|MAIE]]–[[Mara Carfagna|CP]] (8){{efn|\n* {{Color box|{{party color|Us Moderates}}|border=silver}} [[Us Moderates|NM]] (7){{efn|\n* {{Color box|#00519E|border=silver}} [[Cantiere Popolare|CP]] ([[Francesco Saverio Romano|1]])\n* {{Color box|{{party color|Associati"
  },
  "jey States Assembly": {
   "seats": null,
@@ -1641,7 +1641,7 @@
    ],
    [
     "LS",
-    11,
+    12,
     "#FF9300"
    ],
    [
@@ -1732,7 +1732,7 @@
     "#6AB647"
    ]
   ],
-  "raw": "\n<dt>Government (<a href=\"/wiki/Second_Kulbergs_cabinet\" title=\"Second Kulbergs cabinet\">Second Kulbergs cabinet</a>) (51)</dt>\n\n* <style data-mw-deduplicate=\"TemplateStyles:r981673959\">.mw-parser-output .legend{page-break-inside:avoid;break-inside:avoid-column}.mw-parser-output .legend-color{display:inline-block;min-width:1.25em;height:1.25em;line-height:1.25;margin:1px 0;text-align:center;border:1px solid black;background-color:transparent;color:black}.mw-parser-output .legend-text{}</style><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#FFAC01; color:black;border:1px solid black;\"> </span> <a href=\"/wiki/United_List\" title=\"United List\">AS</a> (41)<sup id=\"cite_ref-1\" class=\"reference\"><a href=\"#cite_note-1\"><span class=\"cite-bracket\">[</span>a<span class=\"cite-bracket\">]</span></a></sup>\n\n\n* <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r981673959\" /><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#932330; color:white;border:1px solid black;\"> </span> <a href=\"/wiki/National_Alliance_(Latvia)\" title=\"National Alliance (Latvia)\">NA</a> (10)\n\n<dt>Opposition (49)</dt>\n\n* <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r981673959\" /><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#A8343C; color:white;border:1px solid black;\"> </span> <a href=\"/wiki/Latvia_First\" title=\"Latvia First\">LPV</a> (17)<sup id=\"ci"
+  "raw": "\n<dt>Government (<a href=\"/wiki/Second_Kulbergs_cabinet\" title=\"Second Kulbergs cabinet\">Second Kulbergs cabinet</a>) (51)</dt>\n\n* <style data-mw-deduplicate=\"TemplateStyles:r981673959\">.mw-parser-output .legend{page-break-inside:avoid;break-inside:avoid-column}.mw-parser-output .legend-color{display:inline-block;min-width:1.25em;height:1.25em;line-height:1.25;margin:1px 0;text-align:center;border:1px solid black;background-color:transparent;color:black}.mw-parser-output .legend-text{}</style><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#FFAC01; color:black;border:1px solid grey;\"> </span> <a href=\"/wiki/United_List\" title=\"United List\">AS</a> (41)<sup id=\"cite_ref-1\" class=\"reference\"><a href=\"#cite_note-1\"><span class=\"cite-bracket\">[</span>a<span class=\"cite-bracket\">]</span></a></sup>\n\n\n* <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r981673959\" /><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#932330; color:white;border:1px solid grey;\"> </span> <a href=\"/wiki/National_Alliance_(Latvia)\" title=\"National Alliance (Latvia)\">NA</a> (10)\n\n<dt>Opposition (49)</dt>\n\n* <link rel=\"mw-deduplicated-inline-style\" href=\"mw-data:TemplateStyles:r981673959\" /><span class=\"legend-color mw-no-invert\" style=\"forced-color-adjust:none; background-color:#A8343C; color:white;border:1px solid grey;\"> </span> <a href=\"/wiki/Latvia_First\" title=\"Latvia First\">LPV</a> (17)<sup id=\"cite_"
  },
  "mac Legislative Assembly of Macau": {
   "seats": 33,
@@ -2091,7 +2091,7 @@
    ],
    [
     "UMNO",
-    8,
+    7,
     null
    ],
    [
@@ -2102,11 +2102,6 @@
    [
     "PBB",
     3,
-    null
-   ],
-   [
-    "PRS",
-    1,
     null
    ],
    [
@@ -2133,9 +2128,14 @@
     "PAS",
     7,
     null
+   ],
+   [
+    "WAWASAN",
+    1,
+    null
    ]
   ],
-  "raw": "{{as of|2026|9|11}} <br/>\n'''[[Anwar Ibrahim cabinet|Government]] (48)'''\n{{legend|{{party color|Pakatan Harapan}}|[[Pakatan Harapan|PH]] (20)}}\n* {{colorbox|{{party color|People's Justice Party (Malaysia)}}}} [[People's Justice Party (Malaysia)|PKR]] (10)\n* {{colorbox|{{party color|Democratic Action Party}}}} [[Democratic Action Party (Malaysia)|DAP]] (8)\n* {{colorbox|{{party color|National Trust Party (Malaysia)}}}} [[National Trust Party (Malaysia)|AMANAH]] (2)\n{{legend|{{party color|Barisan Nasional}}|[[Barisan Nasional|BN]] (11)}}\n* {{colorbox|{{party color|United Malays National Organisation}}}} [[United Malay National Organisation|UMNO]] (8)\n* {{colorbox|{{party color|Malaysian Chinese Association}}}} [[Malaysian Chinese Association|MCA]] (3)\n{{legend|{{party color|Gabungan Parti Sarawak}}|[[Gabungan Parti Sarawak|GPS]] (6)}}\n* {{colorbox|{{party color|Parti Pesaka Bumiputera Bersatu}}}} [[Parti Pesaka Bumiputera Bersatu|PBB]] (3)\n* {{colorbox|{{party color|Sarawak People's Party}}}} [[Parti Rakyat Sarawak|PRS]] ([[Rita Sarimah Patrick Insol|1]])\n* {{Color box|{{party color|Progressive Democratic Party (Malaysia)}}}} [[Progressive Democratic Party (Malaysia)|PDP]] ([[Pele Peter Tinggom|1]])\n* {{colorbox|{{party color|Sarawak United Peoples' Party}}}} [[Sarawak United Peoples' Party|SUPP]] ([[:ms:Robert Lau Hui Yew|1]])\n{{legend|{{party color|Gabungan Rakyat Sabah}}|[[Gabungan Rakyat Sabah|GRS]] (3)}}\n*{{Color box|Red}} [[Parti Gagasan Rakyat Sabah|GAGASAN]] (2)\n*{{Colo"
+  "raw": "{{as of|2026|11|22}} <br/>\n'''[[Anwar Ibrahim cabinet|Government]] (46)'''\n{{legend|{{party color|Pakatan Harapan}}|[[Pakatan Harapan|PH]] (20)}}\n* {{colorbox|{{party color|People's Justice Party (Malaysia)}}}} [[People's Justice Party (Malaysia)|PKR]] (10)\n* {{colorbox|{{party color|Democratic Action Party}}}} [[Democratic Action Party (Malaysia)|DAP]] (8)\n* {{colorbox|{{party color|National Trust Party (Malaysia)}}}} [[National Trust Party (Malaysia)|AMANAH]] (2)\n{{legend|{{party color|Barisan Nasional}}|[[Barisan Nasional|BN]] (10)}}\n* {{colorbox|{{party color|United Malays National Organisation}}}} [[United Malay National Organisation|UMNO]] (7)\n* {{colorbox|{{party color|Malaysian Chinese Association}}}} [[Malaysian Chinese Association|MCA]] (3)\n{{legend|{{party color|Gabungan Parti Sarawak}}|[[Gabungan Parti Sarawak|GPS]] (5)}}\n* {{colorbox|{{party color|Parti Pesaka Bumiputera Bersatu}}}} [[Parti Pesaka Bumiputera Bersatu|PBB]] (3)\n* {{Color box|{{party color|Progressive Democratic Party (Malaysia)}}}} [[Progressive Democratic Party (Malaysia)|PDP]] ([[Pele Peter Tinggom|1]])\n* {{colorbox|{{party color|Sarawak United Peoples' Party}}}} [[Sarawak United Peoples' Party|SUPP]] ([[:ms:Robert Lau Hui Yew|1]])\n{{legend|{{party color|Gabungan Rakyat Sabah}}|[[Gabungan Rakyat Sabah|GRS]] (3)}}\n*{{Color box|Red}} [[Parti Gagasan Rakyat Sabah|GAGASAN]] (2)\n*{{Colorbox|{{party color|United Progressive Kinabalu Organisation}}}} [[United Progressive Kinabalu Organisation|UPKO]] (1)"
  },
  "mys Dewan Rakyat": {
   "seats": 222,
@@ -2690,6 +2690,11 @@
     null
    ],
    [
+    "SSZ",
+    1,
+    null
+   ],
+   [
     "Independent",
     4,
     null
@@ -2697,11 +2702,6 @@
    [
     "Unaffiliated",
     1,
-    null
-   ],
-   [
-    "VMSZ/SVM",
-    2,
     null
    ]
   ],
@@ -2757,7 +2757,7 @@
  "syr People's Assembly of Syria": {
   "seats": 210,
   "parsed": [],
-  "raw": "''De jure:''\n*{{legend|{{party color|Independent}}|[[Independent politician|Independent]] (205)}}\n*{{legend|{{party color|Vacant}}|Vacant (5){{Efn|Three of the electoral districts that these seats represent are currently mostly under control of the [[Administrative Council of Jabal Bashan]] amidst the [[Druze insurgency in Southern Syria|Druze insurgency in the region]]. Two seats are left vacant due to the death of Muhammad Mustafa Kaltoum and the resignation of Mudar Hamdan.}}<!--Per Reuters & Syrian Arab News Agency-->}}"
+  "raw": "''De jure:''\n*{{legend|{{party color|Independent}}|[[Independent politician|Independent]] (206)}}\n*{{legend|{{party color|Vacant}}|Vacant (4){{Efn|Three of the electoral districts that these seats represent are currently mostly under control of the [[Administrative Council of Jabal Bashan]] amidst the [[Druze insurgency in Southern Syria|Druze insurgency in the region]], whilst the remaining seat has been left vacant due to the death of Muhammad Mustafa Kaltoum.|name=Vacant}}<!--Per Reuters & Syrian Arab News Agency-->}}"
  },
  "tcd National Assembly of Chad": {
   "seats": 188,
@@ -3009,12 +3009,12 @@
    ],
    [
     ";Chiefs",
-    18,
+    15,
     null
    ],
    [
     "Chiefs",
-    18,
+    15,
     "#6D52CA"
    ],
    [
@@ -3038,6 +3038,11 @@
     null
    ],
    [
+    ";Vacant",
+    3,
+    null
+   ],
+   [
     ";Presiding officer",
     1,
     null
@@ -3048,7 +3053,7 @@
     null
    ]
   ],
-  "raw": ";Provincial Senators (60)\n:{{legend|#008000|[[ZANU–PF]] (33)}}{{legend|{{party colour|Citizens Coalition For Change}}|[[Citizens Coalition For Change|CCC]] (27)}}\n;Chiefs (18)\n:{{legend|#6D52CA|[[Zimbabwe Council of Chiefs|Chiefs]] (18)}}\n;Persons with disabilities (2)\n:{{legend|#3E66A4|Persons with disabilities (2)}}\n;Presidential appointees (10)\n:{{legend|#white|Presidential appointees (10)}}\n;Vacant (0)\n:{{legend|#C0C0C0|Vacant (0)}}\n;Presiding officer (1)\n:{{legend|black|[[President of the Senate of Zimbabwe|President]] (1)}}"
+  "raw": ";Provincial Senators (60)\n:{{legend|#008000|[[ZANU–PF]] (33)}}{{legend|{{party colour|Citizens Coalition For Change}}|[[Citizens Coalition For Change|CCC]] (27)}}\n;Chiefs (15)\n:{{legend|#6D52CA|[[Zimbabwe Council of Chiefs|Chiefs]] (15)}}\n;Persons with disabilities (2)\n:{{legend|#3E66A4|Persons with disabilities (2)}}\n;Presidential appointees (10)\n:{{legend|#white|Presidential appointees (10)}}\n;Vacant (3)\n:{{legend|#C0C0C0|Vacant (3)}}\n;Presiding officer (1)\n:{{legend|black|[[President of the Senate of Zimbabwe|President]] (1)}}"
  },
  "zwe National Assembly of Zimbabwe": {
   "seats": 280,
