@@ -2860,6 +2860,9 @@ defd2b3a1b,1,js/learn.js,38,quote,Most misleading claims confuse “goes togethe
 dabb8ed0fc,3,js/learn.js,40,number,"Use calculus and electricity; understand the 20th century, power and geopolitics; reason like an analyst."
 03819fa672,3,js/learn.js,89,number,"One clear path from the foundations to quantum physics, AI and geopolitics. Each unit tells you why it matters, who discovered it, gives you 2–4 hands-on steps and a question to check yourself. Go in order, or jump to what interests you."
 0cc89b8534,1,js/learn.js,91,label,"Four tracks run through every stage: 🔢 Math & logic, 🔬 Science, 🌍 People & society, 🧠 Thinking & truth. They meet constantly: statistics checks history, physics dates fossils, psychology explains propaganda."
+39879b4950,3,js/lesson-kit.js,207,number,", min: 1, max: 5, step: 1, value: get(), "
+18a074518c,3,js/lesson-kit.js,235,number,"A clock face with n hours, showing (n minus 1) squared landing on 1"
+8b42eb1881,3,js/lesson-kit.js,253,number,", cx + (R - 42) * Math.cos(a)); hand.setAttribute("
 2517ccb987,3,js/lib-data.js,11,number,"History of the Conquest of Mexico, Vol. 1"
 d6b0ac5448,3,js/lib-data.js,13,number,The Ghost-Dance Religion and the Sioux Outbreak of 1890
 8eea9824b1,3,js/lib-data.js,23,number,"Our Revolution: Essays on Working-Class and International Revolution, 1904–1917"
@@ -5756,7 +5759,7 @@ d5a9d4337a,3,js/pathmath-t1.js,21,number,"Place value works because grouping is 
 583fe561e5,3,js/pathmath-t1.js,26,number,"Babylonian scribes used a place-value system in base 60. It survives in 60 minutes, 60 seconds and 360 degrees."
 a9e987004b,3,js/pathmath-t1.js,27,number,"A base-20 place-value system with a symbol for zero, used for calendars and astronomy."
 efaeca54a3,3,js/pathmath-t1.js,29,number,Al-Khwarizmi wrote on Hindu numerals in Baghdad; Fibonacci’s Liber Abaci (1202) promoted them to European merchants. We call them Hindu–Arabic numerals.
-6cffc6d606,3,js/pathmath-t1.js,31,number,Binary place value (base 2) is how every computer stores numbers
+310b9a75bc,3,js/pathmath-t1.js,31,number,Binary place value (base 2) is how almost every modern computer stores numbers
 890439299a,3,js/pathmath-t1.js,31,number,Scientific notation (6.02 × 10²³) is place value with powers of ten
 b4c6a720f7,1,js/pathmath-t1.js,31,deaths,Telling millions from billions when budgets and death tolls are reported
 48c0315179,3,js/pathmath-t1.js,42,number,Addition and subtraction undo each other: 8 + 5 = 13 and 13 − 5 = 8. Multiplication and division undo each other: 6 × 7 = 42 and 42 ÷ 7 = 6. Knowing these pairs (fact families) means every fact you learn gives you its opposite for free.
@@ -5879,7 +5882,7 @@ e5f99f6a47,3,js/pathmath-t3.js,71,number,"No real number squares to −1, so mat
 9315717479,3,js/pathmath-t3.js,78,number,Multiply (1 + i)(1 + i). What happened geometrically?
 d690d6885f,3,js/pathmath-t3.js,78,number,1 + i has size √2 and angle 45°. Squaring gives size 2 and angle 90°: that is 2i.
 0d5ae00f50,3,js/pathmath-t3.js,80,number,"Defining i² = −1 does not break arithmetic: the rules (commutative, associative, distributive) still hold, which is what makes complex numbers a legitimate number system. Rotation appears because multiplying by i sends (a, b) to (−b, a), exactly a quarter-turn."
-037811fd34,1,js/pathmath-t3.js,85,quote,"Descartes called such roots “imaginary”, meaning they could not be pictured; Euler introduced the symbol i."
+0427d85667,1,js/pathmath-t3.js,85,quote,"Descartes called such roots “imaginary”, a dismissive label, since no real quantity matched them; Euler introduced the symbol i."
 706b29c02e,1,js/pathmath-t3.js,87,quote,Gave an early proof of the fundamental theorem of algebra and popularized the name “complex number”.
 37c69e8341,1,js/pathmath-t3.js,91,quote,"Check products both ways: algebra and “multiply sizes, add angles”."
 a32c88ad80,1,js/pathmath-t3.js,101,quote number,"Euclid’s Elements, written around 300 BCE, started from a few definitions and five postulates, such as “a straight line can be drawn between any two points”, and proved hundreds of results from them. Nothing was accepted because it looked right in a picture. That method (axioms, then deductions) is how all mathematics works today."
@@ -5936,7 +5939,7 @@ c355ba2b5a,3,js/pathmath-t4.js,49,number,A car accelerates with speed v(t) = 2t 
 5f3ae9b424,3,js/pathmath-t4.js,49,number,Distance = ∫₀¹⁰ 2t dt = t² from 0 to 10.
 f1451bf2a0,3,js/pathmath-t4.js,58,number,Recognized and used the fundamental theorem; Leibniz introduced the ∫ sign in 1675.
 7c7f7888ec,3,js/pathmath-t4.js,63,number,Area between y = x and y = x² from 0 to 1
-f0938ba0cb,3,js/pathmath-t4.js,72,number,"An infinite series converges if its partial sums settle on a number. ½ + ¼ + ⅛ + … converges to 1. The harmonic series 1 + ½ + ⅓ + ¼ + … does not: it grows forever, though incredibly slowly. Tests such as the ratio test tell you which is which."
+207e58c1b0,3,js/pathmath-t4.js,72,number,"An infinite series converges if its partial sums settle on a number. ½ + ¼ + ⅛ + … converges to 1. The harmonic series 1 + ½ + ⅓ + ¼ + … does not: it grows forever, though incredibly slowly. Tests tell you which is which: the ratio test settles the first, but for the harmonic series it gives no answer, and the integral test is needed."
 51d2c5cb23,3,js/pathmath-t4.js,74,number,"Plugging ix into the series for eˣ and sorting real and imaginary parts gives Euler’s formula e^(ix) = cos x + i sin x directly. Series also give surprising sums: Euler showed in 1734–35 that 1 + 1/4 + 1/9 + 1/16 + … = π²/6, linking squares of whole numbers to circles."
 41d4b05aff,3,js/pathmath-t4.js,79,number,Use sin x ≈ x − x³/6 to estimate sin(0.5).
 ce9f6e54b3,3,js/pathmath-t4.js,79,number,True value: 0.4794. Two terms give three correct digits.
@@ -6069,11 +6072,12 @@ febfd985ae,3,js/pathmath-t6.js,86,number,"A new polynomial for telling knots apa
 eec5db302b,3,js/pathmath-t6.js,87,number,"Proved the 3D Poincaré conjecture using Richard Hamilton’s Ricci flow, posting his papers online without journal publication."
 ab93fe286d,3,js/pathmath-t6.js,100,number,"On a sphere, the shortest path between two points (a geodesic) is an arc of a great circle, which is why flights from New York to Tokyo pass near Alaska. Draw a triangle from the North Pole to two points on the equator a quarter-turn apart: all three angles are 90°, summing to 270°. The extra 90° (the angular excess) measures the curvature inside the triangle."
 b9f8c3891a,1,js/pathmath-t6.js,101,quote number,"Gauss’s “remarkable theorem” (Theorema Egregium, 1827) says curvature can be measured from inside a surface, by measuring distances alone. One consequence: no flat map of the Earth can keep all distances correct. Another, from the kitchen: fold a pizza slice along its length and it stops drooping, because a surface cannot bend in two directions without stretching."
-92ffb6b0ae,3,js/pathmath-t6.js,102,number,"Riemann (1854) generalized this to spaces of any dimension, with a metric that says how to measure lengths at each point. Tensors are the bookkeeping tools for how quantities change from point to point."
+c239253a6e,3,js/pathmath-t6.js,102,number,"Riemann (1854) generalized this to spaces of any dimension, with a metric that says how to measure lengths at each point. Tensors are the bookkeeping tools for quantities like the metric and curvature, written so they do not depend on the choice of coordinates."
 0d2a72c112,3,js/pathmath-t6.js,103,number,"Einstein’s general relativity (1915) says gravity is the curvature of spacetime. Clocks run at different rates in different gravity and at different speeds; GPS satellite clocks gain about 38 microseconds a day relative to the ground, and without correcting for it, positions would drift by kilometres per day."
 a6e7bf861c,3,js/pathmath-t6.js,106,number,"A sphere of radius R has a triangle with angles 90°, 90°, 90°. What is its area?"
 ccaac08ce7,3,js/pathmath-t6.js,106,number,"= R² × (3π/2 − π) = πR²/2, exactly one eighth of the sphere."
 ee4ba67356,3,js/pathmath-t6.js,109,number,"Curvature is intrinsic because it shows up in measurements made entirely on the surface: angle sums of triangles, circumferences of circles (smaller than 2πr on a sphere), and how a vector rotates when carried around a loop. Since these are measurements, any inhabitant of the space can detect curvature, which is how astronomers test whether the universe is flat."
+129f437798,3,js/pathmath-t6.js,117,number,"Gave the first intrinsic proof of the general Gauss–Bonnet theorem (after Allendoerfer and Weil, 1943), linking curvature to topology."
 b9ba28a783,3,js/pathmath-t6.js,120,number,Start with curves and surfaces in 3D before abstract manifolds.
 bca98d2642,3,js/pathmath-t6.js,121,number,Angle sum of a triangle on a sphere is (more/less) than 180°
 fc3485cec5,3,js/pathmath-t6.js,130,number,"Commutative algebra studies rings such as polynomials in several variables. Hilbert’s Nullstellensatz links algebra and geometry exactly: shapes defined by polynomial equations correspond to certain ideals (special subsets) of a polynomial ring. Every geometric question about such shapes becomes an algebraic question, and vice versa. Algebraic geometry (tier 9) is built on this bridge."
@@ -6145,6 +6149,7 @@ f9c01025f2,3,js/pathmath-t6.js,317,number,Iterate x → 3.2x(1 − x) from 0.5 a
 870b34d78e,3,js/pathmath-t6.js,318,number,Improving the measurement 10-fold buys only about 3.3 more days.
 ad59d8af8b,3,js/pathmath-t6.js,325,number,Rerunning a weather model with a number rounded from 0.506127 to 0.506 gave a completely different forecast; his 1963 paper founded chaos theory.
 c81e6b24e8,1,js/pathmath-t6.js,326,quote,“Period three implies chaos” gave the field its name; May showed chaos in simple population models; Feigenbaum found universality.
+98e8c1cce1,3,js/pathmath-t6.js,327,number,"Robert Brooks and Peter Matelski first drew the set (1978); Mandelbrot’s 1980 computer images made it famous, followed by The Fractal Geometry of Nature (1982)."
 bf4ec59e9a,3,js/pathmath-t6.js,329,number,"Low-fuel routes along chaotic paths (Japan’s Hiten probe, 1991)"
 7c8449989f,3,js/pathmath-t6.js,331,number,"If errors grow 10× per week, a 0.0001 error reaches 1 after?"
 b3bfc9386e,3,js/pathmath-t6.js,333,number,MIT OCW 18.353J Nonlinear Dynamics I: Chaos
@@ -6184,7 +6189,6 @@ ac8556ebad,3,js/pathmath-t8.js,50,number,Move each guest from room n to room n +
 9faf48caa1,1,js/pathmath-t8.js,52,quote,"The diagonal argument works because a listed collection can always be “escaped” by changing one feature per item. It is the same self-reference trick as Gödel’s and Turing’s: whatever list or system you propose, you can build an object it misses."
 6462553e84,3,js/pathmath-t8.js,59,number,"The continuum hypothesis is consistent with ZFC (Gödel) and so is its negation (Cohen, using a new method called forcing; Fields Medal 1966)."
 61fa58b328,3,js/pathmath-t8.js,63,number,How many subsets does a 5-element set have?
-41eb6c27dc,3,js/pathmath-t8.js,65,number,MIT OCW 18.510 Introduction to Mathematical Logic and Set Theory
 05e205b634,3,js/pathmath-t8.js,72,number,"In 1936 Alan Turing defined computation with an imaginary machine: a tape of symbols, a head that reads and writes, and a finite table of rules. Every algorithm that has ever run on any computer can be done by such a machine (the Church–Turing thesis)."
 c3d10946bc,3,js/pathmath-t8.js,74,number,"Among solvable problems, complexity theory asks how long they take. P is the class of problems solvable in polynomial time (time growing like n² or n³, not 2ⁿ). NP is the class whose solutions can be checked quickly: checking a filled Sudoku is easy; filling one in may be hard."
 ad2d0d79a6,3,js/pathmath-t8.js,78,number,"Scan each row, column and box once for repeats: about 3 × 81 checks."
@@ -6223,89 +6227,97 @@ fbb9440089,3,js/pathmath-t8.js,172,number,"p − (number of solutions mod p) + 1
 0f2c71ff2a,1,js/pathmath-t8.js,176,quote,"Proofs for small exponents; Germain, who corresponded under a male pseudonym, proved a major partial case; Kummer handled “regular” primes."
 e9626afae9,3,js/pathmath-t8.js,177,number,Curves of genus 2 or more have only finitely many rational points (Fields Medal 1986).
 e04a9d763e,3,js/pathmath-t8.js,178,number,"The route to Fermat; Wiles’s proof, published in 1995."
+ebdb108ffd,1,js/pathmath-t8.js,179,current number,Full modularity; a multi-year human project to verify Fermat’s Last Theorem in the Lean proof assistant. In September 2026 Anthropic announced an AI-generated Lean proof of the theorem (developing).
 95233d9fb9,3,js/pathmath-t8.js,181,number,In 2013 leaked documents indicated the NSA had promoted an elliptic-curve random-number generator with a likely backdoor; NIST withdrew it in 2014
 7bcac3f934,3,js/pathmath-t8.js,183,number,"Andrew Wiles, with Richard Taylor (1994–95)"
 1600f4260f,1,js/pathmath-t8.js,192,quote number,"Describe a moving object by its position and its momentum together: a point in “phase space”. As the object moves, physics carries the point along. Liouville’s theorem (1838) says areas (volumes) in phase space are preserved: a blob of possible starting states may stretch and twist but never shrinks. Symplectic geometry is the study of spaces with this kind of area structure."
 2bb635da27,1,js/pathmath-t8.js,193,quote current number,"Mikhail Gromov showed in 1985 that symplectic maps are stranger than they look: you cannot squeeze a ball of states through a narrower hole in phase space even though volume is preserved (the “non-squeezing theorem”, a classical cousin of the uncertainty principle). New invariants (Floer homology, Fukaya categories) now connect the field to topology and string theory. John Pardon’s 2026 Fields Med"
 729a5b65d2,1,js/pathmath-t8.js,206,quote,Noncommuting quantities in quantum mechanics; Weyl coined “symplectic”.
 f2d64bf4b0,3,js/pathmath-t8.js,207,number,"Non-squeezing; Floer homology; homological mirror symmetry (Kontsevich, Fields Medal 1998)."
-789a9189eb,3,js/pathmath-t8.js,208,number,Noncommutative geometry (Fields Medal 1982).
+66beee438c,3,js/pathmath-t8.js,208,number,"Noncommutative geometry, building on operator-algebra work that won him the 1982 Fields Medal."
 9b425bc28a,3,js/pathmath-t8.js,223,number,"Homotopy type theory, developed around Vladimir Voevodsky’s univalence axiom (about 2009), reads types as spaces and equalities as paths between points. Univalence says that equivalent structures can be treated as equal, which matches how mathematicians actually reason. The HoTT book was written collaboratively at the Institute for Advanced Study in 2013."
-53f676ec2d,3,js/pathmath-t8.js,224,number,"Proof assistants are now practical. The four colour theorem (2005), the Feit–Thompson theorem (2012) and the Kepler conjecture (2014) have been fully checked by computer. In 2020 Peter Scholze challenged the Lean community to check a difficult new theorem of his; they finished in 2022. Lean’s community library, mathlib, holds a large and growing share of undergraduate and graduate mathematics."
+ef48464e38,1,js/pathmath-t8.js,224,current number,"Proof assistants are now practical. The four colour theorem (2005), the Feit–Thompson theorem (2012) and the Kepler conjecture (2014) have been fully checked by computer. In 2020 Peter Scholze challenged the Lean community to check a difficult new theorem of his and Dustin Clausen; they finished in 2022. In 2026 AI agents began writing huge Lean proofs, including one of Fermat’s Last Theorem. Lean"
 fdd5311ff2,1,js/pathmath-t8.js,225,current number,"AI systems increasingly write proofs in Lean, because Lean can check them. But a check only proves what was formally stated. In 2026, mathematicians warned that a Lean-verified AI proof can still differ from the problem as stated in ordinary language, so human reading of the definitions remains essential."
 cabe65fce4,1,js/pathmath-t8.js,228,quote,"In Lean, what does a proof of “A and B” consist of?"
 37bd78b504,1,js/pathmath-t8.js,228,quote,"Under Curry–Howard, “and” is the type of pairs."
 ceb8d1ef5d,1,js/pathmath-t8.js,229,quote,What does a proof of “if A then B” consist of?
-a51a559cfe,3,js/pathmath-t8.js,241,number,Verified compilers (CompCert) and operating-system kernels (seL4)
-4f3445d19c,1,js/pathmath-t8.js,243,quote,"Under Curry–Howard, what is a proof of “A or B”?"
-c342dd8ca0,1,js/pathmath-t8.js,251,current number,In 2000 the Clay Mathematics Institute named seven great open problems with $1 million for each solution. One is solved; one has contested 2026 claims under review.
-00f4ec7203,3,js/pathmath-t8.js,253,number,Poincaré conjecture: solved by Grigori Perelman in 2002–03 (see algebraic topology). He declined the prize in 2010.
-3b9b1195ee,1,js/pathmath-t8.js,256,quote current number,"Navier–Stokes existence and smoothness (developing, November 2026): must smooth fluid flows in 3D stay smooth, or can they “blow up”? In September 2026 OpenAI announced an AI-generated, Lean-checked proof that the equations can blow up when a carefully designed smooth external force is applied, a case the Clay statement allows but many experts consider an artificial loophole. NYU’s Tristan Buckmas"
-98d2eb727b,3,js/pathmath-t8.js,267,number,Proved the Poincaré conjecture; declined the Fields Medal (2006) and the Clay prize (2010).
-b59e332375,1,js/pathmath-t8.js,268,current,Announced a forced Navier–Stokes blow-up proof produced by AI agents and checked in Lean (developing).
-36454fe04f,1,js/pathmath-t8.js,269,current,Claimed an AI-assisted proof of unforced blow-up (developing).
-e8da515b29,1,js/pathmath-t8.js,275,current number,Implicator: Clay has not accepted the OpenAI claim (Nov 2026)
-81ac7ed3ae,1,js/pathmath-t8.js,275,current number,Effortless Math: the 2026 Navier–Stokes claims explained
-befcf218f3,3,js/pathmath-t8.js,282,number,"In 1967 Robert Langlands, then a young professor at Princeton, wrote a 17-page letter to André Weil proposing deep connections between two worlds. On one side: Galois groups, the symmetries of solutions to polynomial equations, which govern counting solutions modulo primes. On the other: automorphic forms, highly symmetric functions studied with harmonic analysis."
-2d69277917,3,js/pathmath-t8.js,283,number,"The simplest case is centuries old. Quadratic reciprocity (Gauss, 1796) links whether p is a square modulo q to whether q is a square modulo p. Langlands’ conjectures extend this kind of hidden harmony to all equations and all symmetry groups."
-5658f1014a,3,js/pathmath-t8.js,284,number,"Modularity, used to prove Fermat’s Last Theorem, is one case: the number of solutions of an elliptic curve modulo each prime matches the coefficients of a modular form. You can check one example yourself: the curve y² + y = x³ − x² and the form q ∏(1 − qⁿ)²(1 − q¹¹ⁿ)² agree prime by prime."
-f4151fd4ba,3,js/pathmath-t8.js,288,number,Count solutions of y² + y = x³ − x² modulo 5 (plus one point at infinity).
-0d29e9013a,3,js/pathmath-t8.js,288,number,"Try x = 0, …, 4 and y = 0, …, 4: solutions are (0, 0), (0, 4), (1, 0), (1, 4)."
-17c144e654,3,js/pathmath-t8.js,288,number,"With the point at infinity, 5 points. Then a₅ = 5 + 1 − 5 = 1, which equals the q⁵ coefficient of the modular form."
-3e70f06f16,3,js/pathmath-t8.js,289,number,"Since 3 ≡ 3 and 7 ≡ 3 (mod 4), reciprocity predicts 3 is not a square mod 7. Check: squares mod 7 are 1, 2, 4. ✓"
-b9f94b5ac6,1,js/pathmath-t8.js,295,quote,"Proved quadratic reciprocity, which he called the “golden theorem”."
-7915562425,3,js/pathmath-t8.js,296,number,Weil’s letter on mathematical analogies; Langlands’ letter launching the program. Langlands received the Abel Prize in 2018.
-8c8a7e7c01,3,js/pathmath-t8.js,298,number,"Modularity for Fermat; new p-adic geometry (Fields Medal 2018) and, with Laurent Fargues, a geometric approach to local Langlands."
-f6b7ac4bb1,3,js/pathmath-t8.js,303,number,Which part of the Langlands program was proved in 2024?
-ef1d897ab4,3,js/pathmath-t8.js,305,number,Robert Langlands’ papers and the 1967 letter (IAS)
-5917398fc1,3,js/pathmath-t8.js,305,number,Quanta: monumental proof settles geometric Langlands (2024)
-d441374ded,1,js/pathmath-t8.js,313,current number,"In 2012 Mochizuki, at Kyoto University’s RIMS, posted four papers (over 500 pages) developing inter-universal Teichmüller theory (IUT) and claiming a proof. Few could follow them. In 2018 Peter Scholze and Jakob Stix visited Kyoto and reported a serious gap in Corollary 3.12, the key step. Mochizuki replied that they had misunderstood. The papers were published in 2021 in PRIMS, a journal based at"
-2c763dc39b,1,js/pathmath-t8.js,314,current number,"Since then, Kirti Joshi has argued that Scholze and Stix’s objections are wrong but that Mochizuki’s proof is incomplete, and has proposed his own completion; Mochizuki rejects Joshi’s account. In 2026 a project at Japan’s ZEN University (Project LANA) began working toward computer verification of IUT and issued an interim report that declined to rush to a verdict (developing)."
-f7f21589c6,1,js/pathmath-t8.js,327,quote number,“Why abc is still a conjecture”: a gap at Corollary 3.12.
-086f00c1a1,1,js/pathmath-t8.js,329,current number,Joshi’s alternative account; a computer-verification effort with an interim report in July 2026 (developing).
-01c53e073e,3,js/pathmath-t8.js,335,number,Scholze and Stix: Why abc is still a conjecture (2018)
-02e3e6a870,1,js/pathmath-t8.js,335,current number,Kirti Joshi: report on the controversy (2025)
-7deb35e185,1,js/pathmath-t8.js,335,current number,ZEN University: Project LANA interim report (2026)
-83e1ac0349,3,js/pathmath-t8.js,342,number,"Still open: the twin prime conjecture (infinitely many primes two apart, like 11 and 13); the Goldbach conjecture (every even number above 2 is a sum of two primes, checked up to 4 × 10¹⁸); the Collatz conjecture (halve if even, triple and add one if odd: do you always reach 1?); whether π + e is irrational."
-9f7f502885,1,js/pathmath-t8.js,343,quote number,"Recent progress on old problems: In 2013 Yitang Zhang, then a little-known lecturer, proved there are infinitely many prime pairs less than 70 million apart; collaborative work (Polymath) and James Maynard cut the gap to 246. Also in 2013 Harald Helfgott proved the “weak” Goldbach conjecture for odd numbers. In 2019 Terence Tao proved that almost all Collatz sequences get close to small values."
-e9a711e62c,1,js/pathmath-t8.js,344,current number,"Settled: Maryna Viazovska solved sphere packing in 8 dimensions in 2016 (and, with colleagues, in 24), earning a Fields Medal in 2022. In February 2025 Hong Wang and Joshua Zahl proved the three-dimensional Kakeya conjecture about how small a region can be while containing a needle pointing in every direction; Wang received a 2026 Fields Medal. Yu Deng, with Zaher Hani and Xiao Ma, rigorously deri"
-bcf6b2c72b,1,js/pathmath-t8.js,345,quote number,"Amateurs still contribute. In 2023 David Smith, a retired print technician and hobbyist, found the first single tile that covers the plane only without repeating (the “hat”), proved with three professional collaborators. In 2024 an online collaboration, largely of amateurs, determined the fifth busy beaver number."
-b85e16f395,3,js/pathmath-t8.js,348,number,"27 → 82 → 41 → 124 → … it climbs as high as 9,232."
-c9d9a8e9df,3,js/pathmath-t8.js,348,number,It reaches 1 after 111 steps. Nobody can prove every start does.
-82f904f562,3,js/pathmath-t8.js,349,number,"(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43)."
-ed073bcec1,3,js/pathmath-t8.js,355,number,Yitang Zhang; James Maynard; Polymath8; Harald Helfgott
-c418560cc5,3,js/pathmath-t8.js,356,number,"Sphere packing in dimensions 8 and 24; Fields Medal, the second woman to receive it."
-7ced0a9668,1,js/pathmath-t8.js,357,quote,The aperiodic “hat” tile; the fifth busy beaver.
-b3a9743ddb,1,js/pathmath-t8.js,358,current number,"Kakeya in 3D; Fields Medals 2026 to Deng, Pardon, Tsimerman and Wang, the first awarded to Chinese nationals."
-686a2f0022,3,js/pathmath-t8.js,362,number,"3 + 97 (also 11 + 89, 17 + 83, 29 + 71, 41 + 59, 47 + 53)"
-6c2aaa4008,1,js/pathmath-t8.js,364,current number,European Mathematical Society: 2026 Fields Medals
-435f35c4b6,1,js/pathmath-t8.js,369,current number,"Between 2024 and 2026 AI systems went from contest problems to claimed research results; how much they can be trusted, and who gets credit, are live questions."
-cf928a24a6,1,js/pathmath-t8.js,371,quote current number,"In 2024 DeepMind’s AlphaProof and AlphaGeometry reached silver-medal level at the International Mathematical Olympiad; in 2025 systems from Google DeepMind and OpenAI reached gold-medal level. By 2026 AI tools were helping move Erdős problems (hundreds of open questions posed by Paul Erdős) to “solved”. Terence Tao noted that much of the early help was smart literature search, finding old papers t"
-c256666689,1,js/pathmath-t8.js,372,current number,"In September 2026 OpenAI announced a claimed Navier–Stokes blow-up proof produced by many AI agents and checked in Lean (see the Millennium page). Mathematicians praised parts of the result but raised concerns: whether the forced case meets the spirit of the problem, whether Lean statements match the ordinary-language problem, the cost of the computation, and credit for human researchers whose met"
-6eed4a9093,1,js/pathmath-t8.js,373,current number,"Formal verification is central to trusting AI mathematics: a computer can check every step of a Lean proof. But the check covers only what was formally stated, and translating informal statements correctly is hard. In June 2026 a group of mathematicians issued the Leiden Declaration on AI and mathematics, setting out principles for responsible use."
-7d2ea792be,1,js/pathmath-t8.js,385,current,AI-assisted Erdős problem solutions; the Leiden Declaration (June); OpenAI’s Navier–Stokes claim (September); AI-assisted work by Buckmaster and Alpöge (November). All developing.
-88b9ff3980,1,js/pathmath-t8.js,391,current number,Scientific American: AI uncovers solutions to Erdős problems (Feb 2026)
-10a7b75e4b,1,js/pathmath-t8.js,391,current number,arXiv: AI-driven formal proof search on Erdős problems (May 2026)
-6d2a332a9e,1,js/pathmath-t8.js,391,current number,arXiv: why Lean verification of autoformalized proofs is not enough (2026)
-5d50dba4db,3,js/pathmath-t8.js,398,number,"Discovery usually starts with examples and data. As a teenager Gauss studied tables of primes and guessed that primes near N occur with density about 1/ln N; it took a century to prove (the prime number theorem, 1896). Conjectures come from patterns; proofs explain them."
-3087e85cd6,3,js/pathmath-t8.js,400,number,"Results are shared as preprints on arXiv (since 1991), then refereed by journals, which can take years. Errors are found after publication too. Collaboration has grown: online Polymath projects (from 2009) involve dozens of people, and proof assistants let hundreds contribute to one formal proof."
-4c1ffdc4da,3,js/pathmath-t8.js,401,number,"Who gets to do mathematics has changed and is still uneven. Sophie Germain wrote under a male name; Srinivasa Ramanujan, a clerk in Madras, reached Cambridge through a letter to G. H. Hardy in 1913; the first woman to win a Fields Medal was Maryam Mirzakhani in 2014. You can join in now: explore patterns in the OEIS, try Project Euler and Erdős problems, formalize mathematics in Lean, or make a co"
-8accae4d30,3,js/pathmath-t8.js,404,number,Make and test a conjecture: is n² + n + 41 always prime?
-ba64d0f6ee,3,js/pathmath-t8.js,404,number,"n = 40 gives 1,681 = 41². The pattern breaks: evidence is not proof."
-c2648109ec,3,js/pathmath-t8.js,405,number,"Look up the sequence 1, 1, 2, 5, 14, 42 in the OEIS."
-9b3844e892,3,js/pathmath-t8.js,407,number,"Mathematics accumulates because proofs do not expire. Once a theorem is proved and checked, it becomes a permanent tool, which is why a 300-year-old question can be answered by combining ideas from many fields and centuries."
-0f4794c21b,1,js/pathmath-t8.js,409,quote,results “everyone knows” but no one wrote down
-4d79705ff2,3,js/pathmath-t8.js,411,number,Guessed the prime number theorem from tables at about age 15.
-5f904e2fb0,3,js/pathmath-t8.js,413,number,The main international prizes (Fields for under-40s).
-4befe7d90a,3,js/pathmath-t8.js,419,number,What is the first n for which n² + n + 41 is not prime?
+b2f72154bd,1,js/pathmath-t8.js,240,current number,AI agents produced very large Lean proofs; in September Anthropic announced a Claude-made Lean proof of Fermat’s Last Theorem of about 13 million lines (developing).
+a51a559cfe,3,js/pathmath-t8.js,242,number,Verified compilers (CompCert) and operating-system kernels (seL4)
+4f3445d19c,1,js/pathmath-t8.js,244,quote,"Under Curry–Howard, what is a proof of “A or B”?"
+da291c4413,1,js/pathmath-t8.js,246,current number,The Next Web: a Claude-made Lean proof of Fermat’s Last Theorem (2026)
+856df6d0dc,1,js/pathmath-t8.js,252,current number,"In 2000 the Clay Mathematics Institute named seven great open problems with $1 million for each solution. One is solved. In 2026, AI-assisted proofs were claimed for several others; all are still under review."
+00f4ec7203,3,js/pathmath-t8.js,254,number,Poincaré conjecture: solved by Grigori Perelman in 2002–03 (see algebraic topology). He declined the prize in 2010.
+45b4d9db88,1,js/pathmath-t8.js,257,quote current number,"Navier–Stokes existence and smoothness (developing, November 2026): must smooth fluid flows in 3D stay smooth, or can they “blow up”? On 8 September 2026 OpenAI announced an AI-generated, Lean-checked proof that they can blow up when a smooth external force is applied. Clay’s statement allows this case, but several experts see it as a side question, not the core problem. NYU’s Tristan Buckmaster, "
+98d2eb727b,3,js/pathmath-t8.js,268,number,Proved the Poincaré conjecture; declined the Fields Medal (2006) and the Clay prize (2010).
+b59e332375,1,js/pathmath-t8.js,269,current,Announced a forced Navier–Stokes blow-up proof produced by AI agents and checked in Lean (developing).
+841254d7c8,1,js/pathmath-t8.js,270,current,Claimed an AI-assisted proof of unforced Navier–Stokes blow-up (developing).
+d8db7d0f81,1,js/pathmath-t8.js,271,current,"Posted a claimed proof of the Riemann hypothesis, made with Claude and written in Lean, with no human-readable version yet (developing)."
+e8da515b29,1,js/pathmath-t8.js,277,current number,Implicator: Clay has not accepted the OpenAI claim (Nov 2026)
+b02cd5a0e6,1,js/pathmath-t8.js,277,current number,Effortless Math (a test-prep blog): the 2026 Navier–Stokes claims explained
+befcf218f3,3,js/pathmath-t8.js,284,number,"In 1967 Robert Langlands, then a young professor at Princeton, wrote a 17-page letter to André Weil proposing deep connections between two worlds. On one side: Galois groups, the symmetries of solutions to polynomial equations, which govern counting solutions modulo primes. On the other: automorphic forms, highly symmetric functions studied with harmonic analysis."
+0e0e1ea172,3,js/pathmath-t8.js,285,number,"The simplest case is centuries old. Quadratic reciprocity, guessed by Euler and Legendre and first proved by Gauss in 1796, links whether an odd prime p is a square modulo another odd prime q to whether q is a square modulo p. Langlands’ conjectures extend this kind of hidden harmony to vastly more equations and symmetry groups."
+c7cd955bd9,3,js/pathmath-t8.js,286,number,"Modularity, used to prove Fermat’s Last Theorem, is one case: for an elliptic curve, the prime p minus the number of solutions modulo p equals the p-th coefficient of a modular form. You can check one example yourself with the curve y² + y = x³ − x² and the form q ∏(1 − qⁿ)²(1 − q¹¹ⁿ)². Modulo 5 the curve has 4 solutions, and 5 − 4 = 1, the coefficient of q⁵."
+f4151fd4ba,3,js/pathmath-t8.js,290,number,Count solutions of y² + y = x³ − x² modulo 5 (plus one point at infinity).
+0d29e9013a,3,js/pathmath-t8.js,290,number,"Try x = 0, …, 4 and y = 0, …, 4: solutions are (0, 0), (0, 4), (1, 0), (1, 4)."
+17c144e654,3,js/pathmath-t8.js,290,number,"With the point at infinity, 5 points. Then a₅ = 5 + 1 − 5 = 1, which equals the q⁵ coefficient of the modular form."
+3e70f06f16,3,js/pathmath-t8.js,291,number,"Since 3 ≡ 3 and 7 ≡ 3 (mod 4), reciprocity predicts 3 is not a square mod 7. Check: squares mod 7 are 1, 2, 4. ✓"
+b9f94b5ac6,1,js/pathmath-t8.js,297,quote,"Proved quadratic reciprocity, which he called the “golden theorem”."
+7915562425,3,js/pathmath-t8.js,298,number,Weil’s letter on mathematical analogies; Langlands’ letter launching the program. Langlands received the Abel Prize in 2018.
+8c8a7e7c01,3,js/pathmath-t8.js,300,number,"Modularity for Fermat; new p-adic geometry (Fields Medal 2018) and, with Laurent Fargues, a geometric approach to local Langlands."
+f6b7ac4bb1,3,js/pathmath-t8.js,305,number,Which part of the Langlands program was proved in 2024?
+ef1d897ab4,3,js/pathmath-t8.js,307,number,Robert Langlands’ papers and the 1967 letter (IAS)
+5917398fc1,3,js/pathmath-t8.js,307,number,Quanta: monumental proof settles geometric Langlands (2024)
+d441374ded,1,js/pathmath-t8.js,315,current number,"In 2012 Mochizuki, at Kyoto University’s RIMS, posted four papers (over 500 pages) developing inter-universal Teichmüller theory (IUT) and claiming a proof. Few could follow them. In 2018 Peter Scholze and Jakob Stix visited Kyoto and reported a serious gap in Corollary 3.12, the key step. Mochizuki replied that they had misunderstood. The papers were published in 2021 in PRIMS, a journal based at"
+eb05ae1859,1,js/pathmath-t8.js,316,current number,"Since 2024 Kirti Joshi has argued that Scholze and Stix’s objections are wrong but that Mochizuki’s proof is incomplete, and has proposed his own completion; Mochizuki rejects Joshi’s account. Project LANA, a Lean project at Japan’s ZEN University begun in 2024, set out in 2026 to check IUT by computer. Its July 2026 interim report suspended judgment and listed unclear points in the step leading t"
+f7f21589c6,1,js/pathmath-t8.js,329,quote number,“Why abc is still a conjecture”: a gap at Corollary 3.12.
+6c3c5f0780,1,js/pathmath-t8.js,331,current number,"Joshi’s alternative account; LANA (begun 2024) and Mochizuki’s own group working on computer verification, with a LANA interim report in July 2026 (developing)."
+01c53e073e,3,js/pathmath-t8.js,337,number,Scholze and Stix: Why abc is still a conjecture (2018)
+02e3e6a870,1,js/pathmath-t8.js,337,current number,Kirti Joshi: report on the controversy (2025)
+08f6ad49de,1,js/pathmath-t8.js,337,current number,Mochizuki: formalization of IUT (April 2026)
+7deb35e185,1,js/pathmath-t8.js,337,current number,ZEN University: Project LANA interim report (2026)
+83e1ac0349,3,js/pathmath-t8.js,344,number,"Still open: the twin prime conjecture (infinitely many primes two apart, like 11 and 13); the Goldbach conjecture (every even number above 2 is a sum of two primes, checked up to 4 × 10¹⁸); the Collatz conjecture (halve if even, triple and add one if odd: do you always reach 1?); whether π + e is irrational."
+8d6b2843c4,1,js/pathmath-t8.js,345,quote current number,"Recent progress on old problems: In 2013 Yitang Zhang, then a little-known lecturer, proved there are infinitely many prime pairs less than 70 million apart; collaborative work (Polymath) and James Maynard cut the gap to 246 by 2014. In 2026 Julia Stadlmann lowered it to 240, then AI systems claimed 212 and then 186. Also in 2013 Harald Helfgott proved the “weak” Goldbach conjecture for odd number"
+2c490ff9c5,1,js/pathmath-t8.js,346,current number,"Settled: Maryna Viazovska solved sphere packing in 8 dimensions in 2016 (and, with colleagues, in 24), earning a Fields Medal in 2022. In February 2025 Hong Wang and Joshua Zahl proved the three-dimensional Kakeya conjecture: a set holding a needle pointing in every direction can have zero volume, yet must still be fully three-dimensional. Wang received a 2026 Fields Medal. (OpenAI claimed an all-"
+bcf6b2c72b,1,js/pathmath-t8.js,347,quote number,"Amateurs still contribute. In 2023 David Smith, a retired print technician and hobbyist, found the first single tile that covers the plane only without repeating (the “hat”), proved with three professional collaborators. In 2024 an online collaboration, largely of amateurs, determined the fifth busy beaver number."
+b85e16f395,3,js/pathmath-t8.js,350,number,"27 → 82 → 41 → 124 → … it climbs as high as 9,232."
+c9d9a8e9df,3,js/pathmath-t8.js,350,number,It reaches 1 after 111 steps. Nobody can prove every start does.
+82f904f562,3,js/pathmath-t8.js,351,number,"(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43)."
+ed073bcec1,3,js/pathmath-t8.js,357,number,Yitang Zhang; James Maynard; Polymath8; Harald Helfgott
+c418560cc5,3,js/pathmath-t8.js,358,number,"Sphere packing in dimensions 8 and 24; Fields Medal, the second woman to receive it."
+7ced0a9668,1,js/pathmath-t8.js,359,quote,The aperiodic “hat” tile; the fifth busy beaver.
+f276d1847a,1,js/pathmath-t8.js,360,current number,"Kakeya in 3D; Fields Medals 2026 to Deng, Pardon, Tsimerman and Wang. Deng and Wang are the first Chinese citizens to win; China-born Shing-Tung Yau won in 1982 but was not then a Chinese citizen."
+686a2f0022,3,js/pathmath-t8.js,364,number,"3 + 97 (also 11 + 89, 17 + 83, 29 + 71, 41 + 59, 47 + 53)"
+6c2aaa4008,1,js/pathmath-t8.js,366,current number,European Mathematical Society: 2026 Fields Medals
+2b9c5f1495,1,js/pathmath-t8.js,366,current number,Science News: the 2026 twin-prime records
+435f35c4b6,1,js/pathmath-t8.js,371,current number,"Between 2024 and 2026 AI systems went from contest problems to claimed research results; how much they can be trusted, and who gets credit, are live questions."
+cf928a24a6,1,js/pathmath-t8.js,373,quote current number,"In 2024 DeepMind’s AlphaProof and AlphaGeometry reached silver-medal level at the International Mathematical Olympiad; in 2025 systems from Google DeepMind and OpenAI reached gold-medal level. By 2026 AI tools were helping move Erdős problems (hundreds of open questions posed by Paul Erdős) to “solved”. Terence Tao noted that much of the early help was smart literature search, finding old papers t"
+51907384c9,1,js/pathmath-t8.js,374,current number,"In September 2026 OpenAI announced a claimed Navier–Stokes blow-up proof produced by many AI agents and checked in Lean (see the Millennium page). Many mathematicians think it is technically correct, but they raised concerns: whether the forced case meets the spirit of the problem, whether the Lean statements match the ordinary-language problem, how hard the AI-written proof is to understand, and "
+6eed4a9093,1,js/pathmath-t8.js,375,current number,"Formal verification is central to trusting AI mathematics: a computer can check every step of a Lean proof. But the check covers only what was formally stated, and translating informal statements correctly is hard. In June 2026 a group of mathematicians issued the Leiden Declaration on AI and mathematics, setting out principles for responsible use."
+7bc06b9256,1,js/pathmath-t8.js,387,current,AI-assisted Erdős problem solutions; the Leiden Declaration (June); OpenAI’s Navier–Stokes claim (September) and a batch of claimed results (October); Buckmaster and Alpöge’s unforced Navier–Stokes claim and Alpöge’s claimed Lean proof of the Riemann hypothesis (November). All developing.
+c13fc5cbea,1,js/pathmath-t8.js,393,current number,Leiden University: the Leiden Declaration (June 2026)
+88b9ff3980,1,js/pathmath-t8.js,393,current number,Scientific American: AI uncovers solutions to Erdős problems (Feb 2026)
+10a7b75e4b,1,js/pathmath-t8.js,393,current number,arXiv: AI-driven formal proof search on Erdős problems (May 2026)
+6d2a332a9e,1,js/pathmath-t8.js,393,current number,arXiv: why Lean verification of autoformalized proofs is not enough (2026)
+5d50dba4db,3,js/pathmath-t8.js,400,number,"Discovery usually starts with examples and data. As a teenager Gauss studied tables of primes and guessed that primes near N occur with density about 1/ln N; it took a century to prove (the prime number theorem, 1896). Conjectures come from patterns; proofs explain them."
+1c0bfd5ce7,3,js/pathmath-t8.js,402,number,"Results are shared as preprints on arXiv (since 1991), then refereed by journals, which can take years. Errors are found after publication too. Collaboration has grown: online Polymath projects (from 2009) involve dozens of people, and proof assistants let dozens contribute to one formal proof and hundreds to shared libraries such as mathlib."
+4c1ffdc4da,3,js/pathmath-t8.js,403,number,"Who gets to do mathematics has changed and is still uneven. Sophie Germain wrote under a male name; Srinivasa Ramanujan, a clerk in Madras, reached Cambridge through a letter to G. H. Hardy in 1913; the first woman to win a Fields Medal was Maryam Mirzakhani in 2014. You can join in now: explore patterns in the OEIS, try Project Euler and Erdős problems, formalize mathematics in Lean, or make a co"
+8accae4d30,3,js/pathmath-t8.js,406,number,Make and test a conjecture: is n² + n + 41 always prime?
+ba64d0f6ee,3,js/pathmath-t8.js,406,number,"n = 40 gives 1,681 = 41². The pattern breaks: evidence is not proof."
+c2648109ec,3,js/pathmath-t8.js,407,number,"Look up the sequence 1, 1, 2, 5, 14, 42 in the OEIS."
+9b3844e892,3,js/pathmath-t8.js,409,number,"Mathematics accumulates because proofs do not expire. Once a theorem is proved and checked, it becomes a permanent tool, which is why a 300-year-old question can be answered by combining ideas from many fields and centuries."
+0f4794c21b,1,js/pathmath-t8.js,411,quote,results “everyone knows” but no one wrote down
+4d79705ff2,3,js/pathmath-t8.js,413,number,Guessed the prime number theorem from tables at about age 15.
+5f904e2fb0,3,js/pathmath-t8.js,415,number,The main international prizes (Fields for under-40s).
+4befe7d90a,3,js/pathmath-t8.js,421,number,What is the first n for which n² + n + 41 is not prime?
 effd1b38b2,3,js/pathmath.js,11,number,"Functions, logarithms, complex numbers, proof, trigonometry and the tools calculus needs. The GED math test covers tiers 1–2 plus the algebra, functions and coordinate parts of tier 3; trigonometry, logarithms and complex numbers are not on it."
-a3e57de82c,3,js/pathmath.js,57,number,"Add hundreds, tens and ones, carrying when a column passes 9."
-4aeffdb589,3,js/pathmath.js,69,number,", a: v, tol: 0.005, show: nice, steps: ["
-bbebeda5f5,3,js/pathmath.js,72,number,", a: v, show: String(+v.toFixed(4)), steps: ["
-bd6a499836,3,js/pathmath.js,76,number,", a: C(n, r) / 2 ** n, show: fr(C(n, r), 2 ** n), steps: ["
-be63afa7ea,3,js/pathmath.js,257,number,"We added lessons on writing proofs (tier 5), game theory and the mathematics of machine learning (tier 7), AI and how research works (tier 10)."
-0e22bd6352,3,js/pathmath.js,260,number,Homotopy type theory is a foundation of mathematics; it sits in tier 9 here because it is taught alongside the proof assistants that use it.
-f7c4801fd7,1,js/pathmath.js,261,current number,Lessons were drafted with AI (Claude) and checked by a separate AI fact-checker; no human expert has reviewed them yet. Statements about 2025–26 events are labelled developing and re-checked monthly. Corrections are logged publicly.
+e4ae7841dc,3,js/pathmath.js,26,number,"Why negative times negative is positive: six interactive visuals, a full proof, the 1,500-year history and 30 problems with worked solutions."
+a3e57de82c,3,js/pathmath.js,60,number,"Add hundreds, tens and ones, carrying when a column passes 9."
+4aeffdb589,3,js/pathmath.js,72,number,", a: v, tol: 0.005, show: nice, steps: ["
+bbebeda5f5,3,js/pathmath.js,75,number,", a: v, show: String(+v.toFixed(4)), steps: ["
+bd6a499836,3,js/pathmath.js,79,number,", a: C(n, r) / 2 ** n, show: fr(C(n, r), 2 ** n), steps: ["
+be63afa7ea,3,js/pathmath.js,260,number,"We added lessons on writing proofs (tier 5), game theory and the mathematics of machine learning (tier 7), AI and how research works (tier 10)."
+0e22bd6352,3,js/pathmath.js,263,number,Homotopy type theory is a foundation of mathematics; it sits in tier 9 here because it is taught alongside the proof assistants that use it.
+f7c4801fd7,1,js/pathmath.js,264,current number,Lessons were drafted with AI (Claude) and checked by a separate AI fact-checker; no human expert has reviewed them yet. Statements about 2025–26 events are labelled developing and re-checked monthly. Corrections are logged publicly.
 38d9158a87,3,js/physics.js,52,number,In 1619 Kepler found that a planet’s year squared equals its distance cubed (in Earth years and AU). Newton later showed gravity explains why.
 8bbee7ef5e,3,js/physics.js,54,number,", null, Math.pow(q[1], 1.5).toFixed(2) + "
 bc36725a50,3,js/physics.js,59,number,"The rule: an object stays bound if its kinetic energy is less than the energy needed to escape gravity. At any distance r, a circular orbit needs speed √(GM/r), and escape needs √2 times that."
@@ -6814,6 +6826,20 @@ d2ef4e7dd0,1,js/selection.js,63,quote,"Lenin argued a disciplined “vanguard”
 6bb008eea2,1,js/selection.js,80,quote,"Every system answers the same questions: who may compete for power, who decides who wins, what the winner must have done before, and how a bad leader can be removed. Some answer “the voters”, some “the party”, some “the family”, some “God’s representatives”. Each answer selects for different skills and fails in different ways."
 32d9ae42d3,3,js/selection.js,82,number,See also: the Anatomy of power tab (18 countries asked the same ten questions) and the Who really rules? tab.
 c86e7a942e,3,js/selection.js,90,number,"Is democracy the best system? 2,400 years of argument"
+83db7fcd2a,3,js/shell.js,76,number,; const lede = h1.nextElementSibling; if (lede && lede.tagName === 
+a39cddebb5,3,js/shell.js,77,number,) : ((h1 && h1.textContent.trim()) || better || 
+55b1bc2c85,3,js/shell.js,125,number,"Five faculties and 24 disciplines. Each discipline page gathers its path, labs, topics, people, sources and debates."
+bfd96986e3,3,js/shell.js,127,number,"Ten tiers from counting to the research frontier, 479 lessons planned."
+e85a57d9d9,3,js/shell.js,128,number,"Six stages from age 10 to college, across every subject."
+2d807fb4ea,3,js/shell.js,131,number,The map of connections between all 24 disciplines.
+1048e4ea4d,3,js/shell.js,149,number,"Who holds power in 12 states, past and present."
+48d4751577,1,js/shell.js,151,deaths,"Colonial rule, genocide, famine, war and more."
+a06f26cbec,1,js/shell.js,166,label,"How lies are made, and how to catch them"
+3724188f76,1,js/shell.js,168,label,"Claims and propaganda from every side, each with the evidence."
+f55823a622,1,js/shell.js,170,deaths,Death tolls: what can actually be proven
+03606b389b,3,js/shell.js,188,number,"A free lab for every discipline, from a first lesson at age 10 to the research frontier. Every claim is sourced, every picture credited, and every correction published."
+9bc55ebd7c,3,js/shell.js,205,number,"].includes(args[0]) && L.renderSubject) return L.renderSubject(app, "
+e6c29cf8ec,3,js/shell.js,210,number,)[0]; if (OWN.has(h0) || !h0) L.go && L.go((location.hash || 
 064d29dceb,1,js/sides-data.js,6,deaths number,"North Korea launched the full-scale invasion on 25 June 1950 with Stalin’s and Mao’s approval; US-led UN forces and then China joined; about 3 million died; an armistice, not peace, ended it."
 b06edb588a,1,js/sides-data.js,6,deaths number,"Japanese colonial rule; division at the 38th parallel by the US and USSR without Korean consent; two occupation regimes; uprisings, massacres and a border war in 1946–50; both Korean leaders seeking unification by force."
 3666835d17,1,js/sides-data.js,6,deaths,"The division, the occupation, southern massacres, the bombing."
@@ -6894,6 +6920,9 @@ c4a16139fe,1,js/sides-data.js,22,deaths number,"Inflation of about 18% in 1988, 
 75cb026e7f,1,js/sides-data.js,22,quote,The suppression of “counter-revolutionary turmoil”; stability made later growth possible.
 004920bef9,1,js/sides-data.js,22,deaths,"Most deaths occurred in the surrounding streets, a detail Beijing has used to deny there was a massacre at all."
 04aa4c76cf,1,js/sides-data.js,22,deaths,"Diplomatic cables, eyewitness reports, the Tiananmen Mothers’ list of named victims."
+d0f481b454,1,js/sitemap.js,14,deaths,"How to check a claim: who is telling you, claims checked from every side, case files and death tolls."
+02df2f75ae,3,js/sitemap.js,129,number,)[0]); const c = D.data && D.data.cases && D.data.cases[rest]; return deepName(id) + 
+0dd3e64388,3,js/sitemap.js,129,number," + clean(s ? s[1] : c ? (c.t || c.title || c.name || rest) : rest.replace(/-/g, "
 908efd3019,1,js/sourcecheck.js,34,label,"volunteers who rate outlets after public discussions of specific errors, fabrications, corrections and ownership. The discussions are the evidence; read them. Most active English-Wikipedia editors are from North America and Europe, so outlets from other regions get less scrutiny, and some ratings are disputed."
 bccbcdb5af,3,js/sources.js,7,number,"Swedish nonprofit founded in 2005 by Hans Rosling, Ola Rosling and Anna Rosling Rönnlund. Funded by grants from foundations and public bodies; publishes its data free."
 3305563c80,1,js/sources.js,7,quote number,"Its mission is to fight “misconceptions” with a “fact-based worldview”. Its founders’ book Factfulness (2018) argues the world is better than people think, so it has a stake in a progress story."

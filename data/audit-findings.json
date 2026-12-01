@@ -1180,5 +1180,297 @@
 "https://www.quantamagazine.org/update/169054/"
 ],
 "by": "independent"
+},
+{
+"page": "oppression-war",
+"area": "Oppressor and oppressed: war and occupation",
+"claim": "Developing: the UN has verified almost 15,000 civilian deaths and says the real number is likely considerably higher; in the first ten months of 2026 alone it verified at least 2,957 civilians killed",
+"v": "outdated",
+"fix": "Fixed: Developing: the UN has verified almost 18,000 civilian deaths (17,994 from February 2022 to October 2026) and says the real number is likely considerably higher; in the first ten months of 2026 alone it verified at least 2,957 civilians killed, more than in all of 2025",
+"src": [
+"https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20(October)_ENG.pdf",
+"https://news.un.org/en/story/2026/11/1168828",
+"https://en.interfax.com.ua/news/general/1238164.html"
+],
+"by": "monthly"
+},
+{
+"page": "oppression-war",
+"area": "Oppressor and oppressed: war and occupation",
+"claim": "about 12–14 million displaced, the world’s largest displacement crisis",
+"v": "context",
+"fix": "Fixed: about 13 million displaced (about 8.6 million inside Sudan and 4.6 million abroad in November 2026, down from a 2025 peak as some people returned), the world’s largest displacement crisis",
+"src": [
+"https://allafrica.com/stories/202611180008.html",
+"https://www.timeslive.co.za/news/africa/2026-11-06-millions-of-displaced-sudanese-risk-losing-shelter-as-funds-run-low-un-warns",
+"https://www.csis.org/analysis/sudan-war-10-charts"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-anatomy",
+"area": "Anatomy of power",
+"claim": "In February 2026 a court found Yoon guilty of leading an insurrection and sentenced him to life in prison.",
+"v": "context",
+"fix": "Fixed: In February 2026 a court found Yoon guilty of leading an insurrection and sentenced him to life in prison; he appealed, and the appeal verdict is due in January 2027.",
+"src": [
+"https://www.koreatimes.co.kr/amp/southkorea/politics/20260224/ex-president-yoon-suk-yeol-appeals-life-sentence-in-martial-law-case",
+"https://www.seoul.co.kr/news/newsView.php?id=20261105500335"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-alliances",
+"area": "Alliances over time",
+"claim": "IR: 'Post-Khamenei leadership (developing)'",
+"v": "outdated",
+"fix": "Fixed: IR: 'Mojtaba Khamenei (developing)'",
+"src": [
+"https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war",
+"https://www.scmp.com/news/world/middle-east/article/3372847/irans-supreme-leader-warns-us-israel-against-war"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-uspower",
+"area": "How American power works",
+"claim": "and no renewal had passed by late October.",
+"v": "outdated",
+"fix": "Fixed: and no renewal had passed by late November.",
+"src": [
+"https://www.realcleardefense.com/terrorism/articles/congress-must-reauthorize-section-702-of-the-foreign-intelligence-surveillance-act-2026-11-18",
+"https://www.brennancenter.org/media/16217/download/bcj-702-march-2027-deadline-one-pager-9.22.26.pdf"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-uspower",
+"area": "How American power works",
+"claim": "a reported cut of 5,000 US troops in Germany and the cancellation of a planned long-range missile battalion there",
+"v": "understated",
+"fix": "Fixed: a 5,000-troop withdrawal from Germany announced by the Pentagon in May 2026 and the reported cancellation of a planned long-range missile battalion there",
+"src": [
+"https://www.opb.org/article/2026/05/02/u-s-to-withdraw-5000-troops-from-germany/",
+"https://www.armscontrol.org/node/15340",
+"https://www.cfr.org/articles/trump-is-pulling-troops-from-germany-the-missiles-are-a-bigger-problem"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-uspower",
+"area": "How American power works",
+"claim": "a reported cut of 5,000 US troops and a cancelled missile deployment raised doubts",
+"v": "understated",
+"fix": "Fixed: a Pentagon-announced withdrawal of 5,000 US troops and a reportedly cancelled missile deployment raised doubts",
+"src": [
+"https://www.opb.org/article/2026/05/02/u-s-to-withdraw-5000-troops-from-germany/",
+"https://www.armscontrol.org/node/15340"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-americas",
+"area": "The Americas in depth",
+"claim": "Venezuela’s top court made Vice-President Delcy Rodríguez interim president.",
+"v": "context",
+"fix": "Fixed: Venezuela’s top court made Vice-President Delcy Rodríguez interim president. She has promised elections but set no date, and Maduro’s trial is set for June 2027.",
+"src": [
+"https://www.aljazeera.com/news/2026/9/24/venezuelas-delcy-rodriguez-promises-elections-at-un-gives-no-date",
+"https://www.amny.com/new-york/maduro-federal-trial-set-next-june/"
+],
+"by": "monthly"
+},
+{
+"page": "institutions-wef",
+"area": "World institutions & money",
+"claim": "founder Klaus Schwab stepped down in 2025 (developing).",
+"v": "outdated",
+"fix": "Fixed: founder Klaus Schwab stepped down in 2025.",
+"src": [
+"https://en.wikipedia.org/wiki/Klaus_Schwab"
+],
+"by": "monthly"
+},
+{
+"page": "oppression-war",
+"area": "Oppressor and oppressed: war and occupation",
+"claim": "Gaza’s Health Ministry counted 74,645 killed by 10 November 2026",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://qna.org.qa/en/News-Area/News/2026-11/10/gaza-death-toll-from-occupations-offensive-rises-to-74645-health-officials"
+],
+"by": "monthly"
+},
+{
+"page": "oppression-war",
+"area": "Oppressor and oppressed: war and occupation",
+"claim": "Sudan: death estimates range from about 150,000 to 400,000",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.csis.org/analysis/sudan-war-10-charts"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-events",
+"area": "Events",
+"claim": "A US-brokered Gaza ceasefire began October 10, 2025 and has been fragile (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.aljazeera.com/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-events",
+"area": "Events",
+"claim": "In 2025–26 the US pushed for Ukraine peace talks, including meetings in Abu Dhabi in November 2026 (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://saudigazette.com.sa/article/666189/world/abu-dhabi-talks-end-with-russia-ukraine-deal-on-prisoner-swap",
+"https://www.kyivpost.com/post/68714"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-anatomy",
+"area": "Anatomy of power",
+"claim": "The November 2026 midterms gave Democrats both chambers (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-anatomy",
+"area": "Anatomy of power",
+"claim": "In October 2026 Lula won a fourth term with about 52% after losing the first round.",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.oliberal.com/politica/com-100-das-secoes-totalizadas-lula-teve-51-79-e-flavio-48-21-1.1186890",
+"https://www.aljazeera.com/news/2026/10/5/brazils-presidential-race-three-key-takeaways-from-the-first-round"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-anatomy",
+"area": "Anatomy of power",
+"claim": "The last hereditary peers were removed from the House of Lords in April 2026.",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://en.wikipedia.org/wiki/House_of_Lords_(Hereditary_Peers)_Act_2026",
+"https://tribune.com.pk/story/2597075/uk-ends-centuries-old-hereditary-seats-in-parliament-upper-chamber"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-power",
+"area": "Who really rules?",
+"claim": "Mojtaba Khamenei, Supreme Leader since 8 March 2026 (as of November 2026, developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-power",
+"area": "Who really rules?",
+"claim": "A ceasefire in April and a memorandum in June 2026 have not ended the US–Iran conflict (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-power",
+"area": "Who really rules?",
+"claim": "Since the 2026 war Iran has largely closed the Strait of Hormuz (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us",
+"https://aljazeera.com/news/2026/9/28/iran-touts-hormuz-attacks-as-oil-flows-increase-despite-tensions"
+],
+"by": "monthly"
+},
+{
+"page": "case-su-terror",
+"area": "Case file: Stalin’s Great Terror",
+"claim": "In April 2026 Russia’s Supreme Court labelled Memorial “extremist” (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.hrw.org/news/2026/04/10/russia-memorial-rights-group-declared-extremist",
+"https://meduza.io/en/news/2026/04/09/memorial-human-rights-center-suspends-all-work-in-russia-after-supreme-court-designates-movement-extremist"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-uspower",
+"area": "How American power works",
+"claim": "A September 2026 deal expanded US military rights in Greenland while leaving it under Danish sovereignty (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.opb.org/article/2026/09/19/u-s-and-denmark-reach-deal-to-build-u-s-military-presence-in-greenland/",
+"https://aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-uspower",
+"area": "How American power works",
+"claim": "Mauritius and Britain agreed in November 2026 to work on a plan to move the Chagos deal forward by year-end.",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.riotimesonline.com/mauritius-uk-set-year-end-chagos-plan-2026/"
+],
+"by": "monthly"
+},
+{
+"page": "history-modern-marxism",
+"area": "Marxism–Leninism deep dive",
+"claim": "Cuba: Díaz-Canel confirms talks with Washington under a US oil blockade (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.aljazeera.com/news/2026/3/13/cuban-president-diaz-canel-says-talks-held-with-us-amid-trump-threats"
+],
+"by": "monthly"
+},
+{
+"page": "path-math-t-mill",
+"area": "Math path: The Millennium Prize problems",
+"claim": "On 20 November 2026 Levent Alpöge posted a claimed Lean proof of the Riemann hypothesis made with Claude; experts are still checking it (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.quantamagazine.org/update/168664/"
+],
+"by": "monthly"
+},
+{
+"page": "case-usa-ice",
+"area": "Case file: US immigration detention (ICE)",
+"claim": "70,766 held on 24 January 2026, a record at the time; CBS reported about 73,000 from internal figures (developing).",
+"v": "accurate",
+"fix": "Kept: still accurate as of 1 December 2026.",
+"src": [
+"https://www.cbsnews.com/news/ices-detainee-population-record-high-of-73000"
+],
+"by": "monthly"
 }
 ]
