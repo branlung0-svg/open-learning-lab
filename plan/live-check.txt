@@ -1,12 +1,15 @@
-checked 2026-11-27T08:59:11Z
-repo stamp 1795769430, live stamp 1795769430
+checked 2026-12-01T21:36:35Z
+repo stamp 1796160621, live stamp 1796160621
+js/shell.js 200 24929
+js/sitemap.js 200 10245
+css/shell.css 200 8234
 js/isms.js 200 80548
 js/balance.js 200 13596
-js/voices.js 200 12946
+js/voices.js 503 54887
 js/mathpath.js 200 38533
 js/method.js 200 8766
 js/parliaments.js 200 21651
-js/institutions.js 200 20794
+js/institutions.js 200 20781
 js/countries.js 200 33147
 sw.js 200 2026
 data/commons.json 200 5950438
