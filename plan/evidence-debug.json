@@ -11,9 +11,9 @@
   }
  },
  "state": {
-  "all": 2566,
-  "kept": 904,
-  "countries": 106
+  "all": 2591,
+  "kept": 910,
+  "countries": 107
  },
  "famines": {
   "rows": 128,
@@ -30,7 +30,7 @@
   ],
   "sample": [
    {
-    "name": "Famine recorded throughout Near East and Levant, as recorded by Josephus[citation needed]",
+    "name": "Famine recorded throughout Near East and Levant, as recorded by Josephus[citation needed ]",
     "when": "26 BC",
     "where": "Judea",
     "estimate": "20,000+",
@@ -58,7 +58,7 @@
   "rows": 52,
   "with_refs": 48,
   "with_numbers": 47,
-  "notes": 423,
+  "notes": 422,
   "heads": [
    [
     "Event",
@@ -72,16 +72,16 @@
     "name": "Gaza genocide",
     "when": "2023",
     "where": "Israeli-occupied Gaza Strip, Palestine",
-    "estimate": "73,400 \u2013 335,500",
+    "estimate": "73,400 \u2013 186,000",
     "low": 73400.0,
-    "high": 335500.0,
+    "high": 186000.0,
     "refs": [
      {
       "t": "Per the Gaza Health Ministry and Government Information Office, which has previously been deemed reliable by prominent and independent organizations.",
       "u": null
      },
      {
-      "t": "Using methods described in The Lancet, Devi Sridhar, the chair of global health at the University of Edinburgh, wrote in a September 2024 editorial that \"the to",
+      "t": "The Lancet states that \"it is not implausible to estimate that up to 186 000 or even more deaths could be attributable to the current conflict in Gaza\".",
       "u": null
      }
     ]
@@ -101,7 +101,7 @@
   "rows": 129,
   "with_refs": 129,
   "with_numbers": 129,
-  "notes": 288,
+  "notes": 289,
   "heads": [
    [
     "War",
