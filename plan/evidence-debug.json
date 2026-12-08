@@ -11,8 +11,8 @@
   }
  },
  "state": {
-  "all": 2591,
-  "kept": 910,
+  "all": 2612,
+  "kept": 913,
   "countries": 107
  },
  "famines": {
@@ -101,7 +101,7 @@
   "rows": 129,
   "with_refs": 129,
   "with_numbers": 129,
-  "notes": 289,
+  "notes": 291,
   "heads": [
    [
     "War",
@@ -136,32 +136,36 @@
     ]
    },
    {
-    "name": "Taiping Rebellion",
-    "when": "1850\u20131864",
-    "where": "China",
-    "estimate": "20\u201370 million",
+    "name": "Mongol conquests",
+    "when": "1206\u20131368",
+    "where": "Eurasia",
+    "estimate": "20\u201360 million",
     "low": 20000000.0,
-    "high": 70000000.0,
+    "high": 60000000.0,
     "refs": [
      {
-      "t": "Croddy, Eric (2022-11-23). China's Provinces and Populations: A Chronological and Geographical Survey. Springer Nature. ISBN 978-3-031-09165-0. Retrieved 2025-1",
-      "u": "https://books.google.com/books?id=CoidEAAAQBAJ&dq=taiping+rebellion+%252270+million%2522&pg=PA16"
+      "t": "Ho, Ping-Ti (1970). \"An estimate of the total population of Sung-Chin China\". Histoire et institutions, 1. pp. 33\u201354. doi:10.1515/9783111542737-007. ISBN 978-3-",
+      "u": "https://doi.org/10.1515%2F9783111542737-007"
      },
      {
-      "t": "Han, Lianchao; Thayer, Bradley A. (2022-09-30). Understanding the China Threat. Taylor & Francis. ISBN 978-1-000-72098-3. Retrieved 2025-12-18.",
-      "u": "https://books.google.com/books?id=4V2CEAAAQBAJ&dq=taiping+rebellion+%252270+million%2522&pg=PT74"
+      "t": "McEvedy, Colin; Jones, Richard M. (1978). Atlas of World Population History. New York, NY: Puffin. p. 172. ISBN 9780140510768.",
+      "u": null
      },
      {
-      "t": "\"Taiping Rebellion\". Encyclop\u00e6dia Britannica. 21 August 2024.",
-      "u": "https://www.britannica.com/event/Taiping-Rebellion"
+      "t": "Graziella Caselli, Gillaume Wunsch, Jacques Vallin (2005). Demography: Analysis and Synthesis, Four Volume Set: A Treatise in Population. Academic Press. p.34. ",
+      "u": null
      },
      {
-      "t": "Platt, Stephen R. (2012). Autumn in the Heavenly Kingdom: China, the West, and the Epic Story of the Taiping Civil War. New York: Knopf. p. xxiii. ISBN 978-0-30",
-      "u": "https://archive.org/details/autumninheavenly00plat"
+      "t": "\"Selected Death Tolls for Wars, Massacres and Atrocities Before the 20th Century\". Necrometrics.",
+      "u": "https://necrometrics.com/pre1700a.htm"
      },
      {
       "t": "\"International Programs \u2013 Historical Estimates of World Population\". United States Census Bureau. Archived from the original on 6 March 2013.",
       "u": "https://web.archive.org/web/20130306081718/https://www.census.gov/population/international/data/worldpop/table_history.php"
+     },
+     {
+      "t": "abdirahmanjama (2019-04-26). \"Death Toll of the Mongol Conquests\". History at Normandale. Retrieved 2025-05-09.",
+      "u": "https://historyatnormandale.wordpress.com/2019/04/26/death-toll-of-the-mongol-conquests/"
      }
     ]
    }
