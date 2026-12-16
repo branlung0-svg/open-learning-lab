@@ -11,15 +11,15 @@
   }
  },
  "state": {
-  "all": 2612,
-  "kept": 913,
+  "all": 2648,
+  "kept": 918,
   "countries": 107
  },
  "famines": {
   "rows": 128,
   "with_refs": 93,
   "with_numbers": 124,
-  "notes": 276,
+  "notes": 278,
   "heads": [
    [
     "Date",
@@ -101,7 +101,7 @@
   "rows": 129,
   "with_refs": 129,
   "with_numbers": 129,
-  "notes": 291,
+  "notes": 285,
   "heads": [
    [
     "War",
